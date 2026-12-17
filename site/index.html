@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forge: scheduler replay</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" width="28" height="28" alt="">
+    <h1>Forge</h1>
+    <span class="sub">scheduler replay</span>
+    <nav>
+      <a href="index.html" aria-current="page">Replay</a>
+      <a href="results.html">Results</a>
+      <a href="how.html">How it works</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="picker" id="picker" role="group" aria-label="Recorded runs"></div>
+    <p class="blurb" id="blurb"></p>
+
+    <div class="controls">
+      <button id="play" aria-label="Play">Play</button>
+      <select id="speed" aria-label="Playback speed">
+        <option value="0.25">0.25x</option>
+        <option value="0.5">0.5x</option>
+        <option value="1" selected>1x</option>
+        <option value="2">2x</option>
+        <option value="4">4x</option>
+      </select>
+      <input type="range" id="scrub" min="0" max="1000" value="0" step="1" aria-label="Time">
+      <span class="time num" id="time">0.00 s</span>
+      <span class="facts" id="facts"></span>
+    </div>
+
+    <div class="tiles" id="tiles"></div>
+
+    <div class="legend">
+      <span class="key"><span class="sw queued"></span>queued</span>
+      <span class="key"><span class="sw prefill"></span>prefill (reading the prompt)</span>
+      <span class="key"><span class="sw decode"></span>decode (writing tokens)</span>
+      <span class="key"><span class="sw paused"></span>paused (blocks taken back, recomputed later)</span>
+      <span class="key"><span class="sw shared"></span>KV block shared by 2+ requests</span>
+      <span class="key"><span class="sw free"></span>free block</span>
+    </div>
+
+    <div class="grid">
+      <section class="panel wide">
+        <h2 id="lanes-title">Requests over time</h2>
+        <p class="note" id="lanes-note">One row per request, in arrival order. The line is the playhead.</p>
+        <canvas id="lanes" height="340"></canvas>
+      </section>
+      <section class="panel">
+        <h2 id="kv-title">KV cache blocks</h2>
+        <p class="note" id="kv-note">Each cell is one block of 16 tokens, colored by what its request is doing.</p>
+        <canvas id="kv" height="300"></canvas>
+      </section>
+      <section class="panel">
+        <h2 id="tree-title">Prefix tree</h2>
+        <p class="note" id="tree-note">One row per running request, one column per block. Shared prefixes merge.</p>
+        <canvas id="tree" height="300"></canvas>
+      </section>
+      <section class="panel">
+        <h2 id="gpu-title">GPU time split</h2>
+        <p class="note" id="gpu-note">Share of each 250 ms spent on prefill, decode, or idle.</p>
+        <canvas id="gpu" height="240"></canvas>
+      </section>
+      <section class="panel">
+        <h2 id="energy-title">Energy per request</h2>
+        <p class="note" id="energy-note">GPU board energy charged to each finished request, split by phase.</p>
+        <canvas id="energy" height="240"></canvas>
+      </section>
+    </div>
+
+    <details class="table" id="table-view">
+      <summary>Show the requests as a table</summary>
+      <div id="table"></div>
+    </details>
+  </main>
+
+  <footer id="footer">
+    Recorded from the Forge server (C++/CUDA path) serving Qwen3-8B FP8 on one RTX 5080. Energy is GPU board
+    energy from NVML; the sensor refreshes about every 250 ms, so per-request numbers are estimates.
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip"></div>
+  <script src="viz.js"></script>
+</body>
+</html>

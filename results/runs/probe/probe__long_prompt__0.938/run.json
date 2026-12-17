@@ -1,0 +1,21 @@
+{
+ "rate_rps": 0.9375,
+ "engine": "vllm_default",
+ "workload": "long_prompt",
+ "workload_sha256": "2ce1c4aa5f5651ee2cb447075770450b8b5483ad59a93f7f1e23da0bd3c0181b",
+ "mode": "open",
+ "window": {
+  "warmup_s": 15,
+  "measure_s": 45,
+  "drain_s": 60
+ },
+ "slo": {
+  "ttft_s": 2.0,
+  "tpot_s": 0.1
+ },
+ "requests_sent": 56,
+ "started_utc": "2026-12-11T03:38:40Z",
+ "commit": "8792e1c",
+ "status": "ok",
+ "finished_utc": "2026-12-11T03:39:43Z"
+}

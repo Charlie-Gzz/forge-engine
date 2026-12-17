@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-12-10T20:07:00Z",
+  "note": "M0 step 6: each baseline serves its model on the RTX 5080 and answers a test request. Values copied from each engine's startup log (what it loaded, not the flags passed); paths removed.",
+  "vllm": {
+    "image": "vllm/vllm-openai:v0.34.0",
+    "model": "RedHatAI/Qwen3-8B-FP8-dynamic@890802947aff79ff55e36f966e60a332a61e52cb",
+    "flags": {"max_model_len": 8192, "gpu_memory_utilization": 0.85},
+    "loaded": {
+      "linear_kernel": "CutlassFP8ScaledMMLinearKernel for CompressedTensorsW8A8Fp8",
+      "attention_backend": "FLASH_ATTN",
+      "weights_gib": 8.8,
+      "kv_cache_gib": 3.32,
+      "kv_cache_tokens": 20992,
+      "cuda_graphs": "PIECEWISE (51 sizes) and FULL (35 sizes)",
+      "torch_compile_s": 32.4,
+      "startup_to_healthy_s": 180
+    },
+    "test_request": {"prompt": "What is 17 times 23? Answer with the number only.", "thinking": false, "temperature": 0, "answer": "391", "correct": true},
+    "env": {"VLLM_NO_USAGE_STATS": "1", "DO_NOT_TRACK": "1", "HF_HUB_DISABLE_TELEMETRY": "1", "HF_HUB_OFFLINE": "1"}
+  },
+  "llamacpp": {
+    "image": "ghcr.io/ggml-org/llama.cpp:server-cuda13-b13151@sha256:a244c8039485013a25560c6d66805920538dd127586ad1d373653ac7f4266505",
+    "model": "Qwen/Qwen3-8B-GGUF@7c41481f57cb95916b40956ab2f0b139b296d974 (Qwen3-8B-Q8_0.gguf; a different format from FP8, labeled as such)",
+    "flags": {"n_gpu_layers": 99, "ctx_size": 8192, "jinja": true},
+    "loaded": {
+      "build_info": "b13151-f7c9e791e",
+      "slots": 4,
+      "n_ctx_per_slot": 8192,
+      "kv_unified": true,
+      "gpu_memory_used_mib_including_desktop": 10980,
+      "startup_to_healthy_s": 5
+    },
+    "test_request": {"prompt": "What is 17 times 23? Answer with the number only.", "thinking": false, "temperature": 0, "answer": "391", "correct": true},
+    "note": "llama.cpp has no usage reporting. Default 4 slots; the frozen benchmark method (M4) sets the slot count and records it."
+  }
+}

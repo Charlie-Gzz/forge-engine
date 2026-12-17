@@ -1,0 +1,13 @@
+# Modal spending caps. modal_runs/guard.py enforces them before every launch.
+total_usd: 25.0
+buckets:
+  dev: 10.0       # image builds, debugging, smoke tests, sanitizer fallback
+  reserve: 15.0   # final measured runs only
+function_timeout_s: 1800   # 30 minutes per function
+run_timeout_s: 3600        # 60 minutes per whole run
+max_failed_in_a_row: 3     # same purpose: back to local debugging
+allowed_gpus: [none, L4, "L4:2", L40S, "L40S:2", "A10:2", RTX-PRO-6000, H100]
+cpu_only_cores: 2          # CPU functions are requested with this many cores
+# The guard's worst case (GPU price x timeout x 1.15) is multiplied by this. Sanitizer runs on an L4 billed up
+# to 1.44x the GPU price alone (ledger rows 4 to 6: CPU-heavy tools and image builds), above the 15% allowance.
+guard_safety_factor: 1.5

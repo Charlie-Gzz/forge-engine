@@ -1,0 +1,42 @@
+{
+ "first_window": {
+  "from_s": 300,
+  "to_s": 1200,
+  "requests": 870,
+  "p95_ttft_ms": 492.95,
+  "tok_s": 206.5,
+  "gpu_peak_mib": 13785
+ },
+ "last_window": {
+  "from_s": 6300.0,
+  "to_s": 7200.0,
+  "requests": 870,
+  "p95_ttft_ms": 492.83,
+  "tok_s": 208.0,
+  "gpu_peak_mib": 13991
+ },
+ "container_mem_mib": {
+  "first": 1240.9820689655173,
+  "last": 1315.4515862068965
+ },
+ "checks": {
+  "p95_ttft_ratio": 0.9998,
+  "tok_s_ratio": 1.0073,
+  "gpu_growth_mib": 206,
+  "mem_growth_mib": 74.5,
+  "errors": 0,
+  "kv_all_free": true,
+  "engine_alive": true
+ },
+ "passed": {
+  "p95_ttft_ratio": true,
+  "tok_s_ratio": true,
+  "gpu_growth_mib": true,
+  "mem_growth_mib": true,
+  "errors": true,
+  "kv_all_free": true,
+  "engine_alive": true
+ },
+ "pass": true,
+ "errors_sample": []
+}

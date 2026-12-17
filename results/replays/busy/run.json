@@ -1,0 +1,35 @@
+{
+ "name": "busy",
+ "title": "Busy, shared prompts",
+ "blurb": "Requests that share long system prompts at 0.75 C. The prefix cache serves the shared blocks, so the prefix tree lights up and many prompts skip most of their prefill.",
+ "recorded_utc": "2026-12-12T03:16:20Z",
+ "engine": {
+  "num_blocks": 1312,
+  "block_size": 16,
+  "kv_tokens": 20992,
+  "kv_backend": "cpp",
+  "scheduler_backend": "cpp",
+  "kernels": "cuda",
+  "cuda_graphs": true
+ },
+ "workload": "shared_prefix",
+ "rate_rps": 3.3818,
+ "multiple_of_c": 0.75,
+ "span_s": 15.0,
+ "batch_concurrency": 0,
+ "first_rid": 3,
+ "client_statuses": {
+  "ok": 51
+ },
+ "clock": {
+  "offset_s": 0.0006415843963623047,
+  "rtt_s": 0.0,
+  "rounds": 20
+ },
+ "power_source": "NVML_FI_DEV_POWER_INSTANT",
+ "calibration": {
+  "idle_w": 11.037,
+  "w_prefill": 0.02193805769673181,
+  "w_decode": 0.14052331783324928
+ }
+}

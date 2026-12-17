@@ -1,0 +1,47 @@
+{
+ "interactive": {
+  "requests": 338,
+  "finished": 34,
+  "errors": 304,
+  "incomplete": 0,
+  "length_mismatch": 0,
+  "offered_rps": 5.633,
+  "ttft_ms": {
+   "p50": "inf",
+   "p95": "inf",
+   "p99": "inf"
+  },
+  "itl_ms": {
+   "p50": 16.96,
+   "p95": 22.47,
+   "p99": 207.56
+  },
+  "tpot_ms_mean": 21.46,
+  "output_tok_s": 70.8,
+  "request_rps": 0.553,
+  "goodput_rps": 0.567,
+  "slo_met_frac": 0.1006,
+  "span_s": 61.45,
+  "output_tokens": 4352
+ },
+ "window": {
+  "seconds": 60.0,
+  "tokens_streamed": {
+   "interactive": 3900
+  },
+  "tokens_per_s": {
+   "interactive": 65.0
+  },
+  "gpu_peak_mib": 12935,
+  "gpu_mean_power_w": 256.3,
+  "gpu_energy_j": 15328.9,
+  "j_per_token": 3.9305
+ },
+ "gpu_peak_mib_run": 12935,
+ "prompt_tokens_sum": 58501,
+ "status": "ok",
+ "errors_sample": [
+  "HTTP 500: {\"error\":{\"code\":500,\"message\":\"Context size has been exceeded.\",\"type\":\"server_error\"}}",
+  "{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+ ]
+}

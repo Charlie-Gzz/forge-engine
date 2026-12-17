@@ -1,0 +1,60 @@
+# CPU only, no model downloads, no GPUs or paid services. Target: under 8 minutes.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      HF_HUB_OFFLINE: "1"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      DO_NOT_TRACK: "1"
+      USE_HUB_KERNELS: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.10"
+      - name: Install
+        run: |
+          uv venv --python 3.12
+          uv pip install --index-strategy unsafe-best-match -r requirements-ci.txt
+      - name: Build the C++ core module (forge._core, no CUDA)
+        run: uv pip install --no-build-isolation -e . -C cmake.define.FORGE_BUILD_OPS=OFF
+      - name: Lint
+        run: |
+          uv run --no-project ruff check .
+          uv run --no-project ruff format --check .
+      - name: Tests (CPU)
+        run: uv run --no-project python -m pytest -m "not gpu" -rs
+
+  cpp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        preset: [ci, ci-clang, asan, tsan]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: sudo apt-get update && sudo apt-get install -y ninja-build clang-18 clang-format-18
+      - name: Format check
+        if: matrix.preset == 'ci'
+        run: clang-format-18 --dry-run --Werror $(git ls-files 'core/*.hpp' 'core/*.cpp' 'core_py/*.cpp' 'ops/*.cpp' 'ops/*.cu' 'tests/cpp/*.cpp')
+      - name: Configure
+        run: cmake --preset ${{ matrix.preset }} -DCMAKE_CXX_COMPILER=${{ matrix.preset == 'ci' && 'g++' || 'clang++-18' }}
+      - name: Build
+        run: cmake --build --preset ${{ matrix.preset }}
+      - name: Test
+        run: |
+          # TSan cannot map its shadow memory with the runner kernel's high ASLR entropy
+          if [ "${{ matrix.preset }}" = tsan ]; then sudo sysctl vm.mmap_rnd_bits=28; fi
+          ctest --preset ${{ matrix.preset }}

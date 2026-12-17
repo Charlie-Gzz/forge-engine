@@ -1,0 +1,193 @@
+{
+  "method": "DECISIONS M12 (2026-12-11 21:03 UTC)",
+  "power_source": "NVML_FI_DEV_POWER_INSTANT",
+  "clock": {
+    "offset_s": 0.0003266334533691406,
+    "rtt_s": 0.00051116943359375,
+    "rounds": 20
+  },
+  "median": {
+    "idle_w": 11.037,
+    "e_prefill_j": 0.02193805769673181,
+    "e_decode_j": 0.14052331783324928,
+    "e_decode_batch8_j": 0.36365610039417706
+  },
+  "per_repeat": {
+    "0": {
+      "idle_w": 10.703,
+      "e_prefill_j": 0.021784842306377807,
+      "e_decode_j": 0.14071064678144893,
+      "e_decode_batch8_j": 0.3639932461828772
+    },
+    "1": {
+      "idle_w": 11.156,
+      "e_prefill_j": 0.02193805769673181,
+      "e_decode_j": 0.14029611175321335,
+      "e_decode_batch8_j": 0.36365610039417706
+    },
+    "2": {
+      "idle_w": 11.037,
+      "e_prefill_j": 0.021956055385003746,
+      "e_decode_j": 0.14052331783324928,
+      "e_decode_batch8_j": 0.36355576775471093
+    }
+  },
+  "phases": [
+    {
+      "phase": "idle",
+      "window": [
+        1797042970.2239585,
+        1797043030.2239585
+      ],
+      "energy_j": 644.0201244095563,
+      "median_w": 10.703,
+      "samples": 1199,
+      "repeat": 0,
+      "prefill_tokens": 0.0,
+      "decode_tokens": 0.0
+    },
+    {
+      "phase": "prefill",
+      "window": [
+        1797043051.2246234,
+        1797043111.2246234
+      ],
+      "energy_j": 16388.60226691008,
+      "median_w": 271.772,
+      "samples": 1200,
+      "repeat": 0,
+      "prefill_tokens": 722815.5267527505,
+      "decode_tokens": 0.0
+    },
+    {
+      "phase": "decode",
+      "window": [
+        1797043133.5699582,
+        1797043193.5699582
+      ],
+      "energy_j": 13361.504492222799,
+      "median_w": 218.7645,
+      "samples": 1200,
+      "repeat": 0,
+      "prefill_tokens": 59935.0,
+      "decode_tokens": 81114.33093131658
+    },
+    {
+      "phase": "decode_8",
+      "window": [
+        1797043255.4490323,
+        1797043315.4490323
+      ],
+      "energy_j": 10829.419375876008,
+      "median_w": 180.159,
+      "samples": 1200,
+      "repeat": 0,
+      "prefill_tokens": 384.0,
+      "decode_tokens": 27964.458415572626
+    },
+    {
+      "phase": "idle",
+      "window": [
+        1797043344.5061543,
+        1797043404.5061543
+      ],
+      "energy_j": 672.5466877258967,
+      "median_w": 11.156,
+      "samples": 1200,
+      "repeat": 1,
+      "prefill_tokens": 0.0,
+      "decode_tokens": 0.0
+    },
+    {
+      "phase": "prefill",
+      "window": [
+        1797043425.5616012,
+        1797043485.5616012
+      ],
+      "energy_j": 16505.80603950921,
+      "median_w": 273.901,
+      "samples": 1200,
+      "repeat": 1,
+      "prefill_tokens": 721870.926698694,
+      "decode_tokens": 0.0
+    },
+    {
+      "phase": "decode",
+      "window": [
+        1797043507.8613667,
+        1797043567.8613667
+      ],
+      "energy_j": 13358.938663350213,
+      "median_w": 216.4805,
+      "samples": 1200,
+      "repeat": 1,
+      "prefill_tokens": 59651.73033793176,
+      "decode_tokens": 81120.81952425248
+    },
+    {
+      "phase": "decode_8",
+      "window": [
+        1797043629.8572984,
+        1797043689.8572984
+      ],
+      "energy_j": 10843.238526809098,
+      "median_w": 180.445,
+      "samples": 1200,
+      "repeat": 1,
+      "prefill_tokens": 384.0,
+      "decode_tokens": 27953.482154252142
+    },
+    {
+      "phase": "idle",
+      "window": [
+        1797043718.996824,
+        1797043778.996824
+      ],
+      "energy_j": 662.2606256793729,
+      "median_w": 11.037,
+      "samples": 1200,
+      "repeat": 2,
+      "prefill_tokens": 0.0,
+      "decode_tokens": 0.0
+    },
+    {
+      "phase": "prefill",
+      "window": [
+        1797043800.0998049,
+        1797043860.0998049
+      ],
+      "energy_j": 16498.12248334207,
+      "median_w": 274.078,
+      "samples": 1200,
+      "repeat": 2,
+      "prefill_tokens": 721254.4423693788,
+      "decode_tokens": 0.0
+    },
+    {
+      "phase": "decode",
+      "window": [
+        1797043882.4647808,
+        1797043942.4647808
+      ],
+      "energy_j": 13357.800832647205,
+      "median_w": 217.9785,
+      "samples": 1200,
+      "repeat": 2,
+      "prefill_tokens": 59145.0,
+      "decode_tokens": 81103.9058330895
+    },
+    {
+      "phase": "decode_8",
+      "window": [
+        1797044004.184697,
+        1797044064.184697
+      ],
+      "energy_j": 10828.90917208075,
+      "median_w": 180.3635,
+      "samples": 1200,
+      "repeat": 2,
+      "prefill_tokens": 384.0,
+      "decode_tokens": 27941.40252415588
+    }
+  ]
+}

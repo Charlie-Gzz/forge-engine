@@ -1,0 +1,33 @@
+{
+ "recorded_utc": "2026-12-12T12:40:51Z",
+ "commit": "8cb5167",
+ "where": "Modal L4 (sm_89 build of the same kernels), CUDA 13.0 toolkit",
+ "suite": [
+  "tests/kernels/test_l2_bitmask.py",
+  "tests/kernels/test_l2_speculative.py"
+ ],
+ "tools": {
+  "memcheck": {
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 13.3,
+   "error_summary_lines": [
+    0
+   ],
+   "racecheck_summary_lines": [],
+   "printed_error_kernels": {},
+   "pytest": "19 passed"
+  },
+  "initcheck": {
+   "exit_code": null,
+   "timed_out": true,
+   "seconds": 360.7,
+   "error_summary_lines": [],
+   "racecheck_summary_lines": [],
+   "printed_error_kernels": {
+    "forge::ops::sampling::argmax_row": 100
+   },
+   "pytest": null
+  }
+ }
+}

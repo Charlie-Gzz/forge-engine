@@ -1,0 +1,10 @@
+# Glass box explanation thresholds. Frozen 2026-12-11 16:59 UTC, before any scripted scenario or
+# suite result. Changing one after that is logged with the earlier value.
+slow_start_ms: 500          # queue wait (arrival to first admission) at or above this is "slow start"
+fast_first_token_ms: 500    # "fast" needs the first token within this ...
+fast_cached_share: 0.5      # ... and at least this share of the prompt served from the prefix cache
+slow_decode_ratio: 0.6      # decode speed below this x the recent median is "slower than usual"
+median_window_s: 60         # the median is over requests finished in this window ...
+median_min_output_tokens: 8 # ... with at least this many output tokens
+long_prefill_ms: 1000       # prompt processing (admission to first token) at or above this is "long prompt"
+max_sentences: 2

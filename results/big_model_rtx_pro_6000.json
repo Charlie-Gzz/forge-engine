@@ -1,0 +1,96 @@
+{
+ "recorded_utc": "2026-12-12T17:26:17Z",
+ "commit": "8f37465",
+ "modal_gpu": "RTX-PRO-6000",
+ "attempt": "m15-20261212T172227Z",
+ "model": "RedHatAI/Qwen3-14B-FP8-dynamic@7bd515207d",
+ "compare_model": "RedHatAI/Qwen3-8B-FP8-dynamic@890802947a",
+ "gpus": [
+  "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.06, 97887 MiB"
+ ],
+ "exit_code": 0,
+ "seconds": 224.2,
+ "result": {
+  "recorded_utc": "2026-12-12T17:26:07Z",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "l3_subset": {
+   "prompts": 16,
+   "vs_reference": {
+    "positions": 1024,
+    "top1_disagree_pct": 2.3438,
+    "mean_kl": 0.007616143673658371,
+    "p99_kl": 0.09564628452062607,
+    "max_kl": 0.3951943814754486
+   },
+   "batch_invariance": {
+    "positions": 1024,
+    "top1_disagree_pct": 2.3438,
+    "mean_kl": 0.007466421462595463,
+    "p99_kl": 0.11749592423439026,
+    "max_kl": 0.3355695605278015
+   },
+   "engine_greedy": {
+    "prompts": 16,
+    "identical": 4,
+    "first_flip_positions": [
+     19,
+     6,
+     0,
+     21,
+     16,
+     11,
+     52,
+     15,
+     29,
+     45,
+     37,
+     17
+    ],
+    "graph_replays": 63,
+    "steps": 65
+   },
+   "thresholds": {
+    "floor_model": "qwen3-8b-fp8",
+    "mean_kl_max": 0.02094283513724804,
+    "top1_disagree_pct_max": 4.1016
+   },
+   "passed": true
+  },
+  "timing": [
+   {
+    "model": "qwen3-14b-fp8",
+    "weights_gib": 15.21,
+    "prefill_tokens": 2048,
+    "context": 1024,
+    "prefill_ms": 107.40086364746094,
+    "prefill_tok_s": 19068.74796391283,
+    "decode_b1_ms": 18.039023399353027,
+    "decode_b1_tok_s": 55.435373515612,
+    "decode_b32_ms": 25.861215591430664,
+    "decode_b32_tok_s": 1237.3741631311204,
+    "graph_replays": 72
+   },
+   {
+    "model": "qwen3-8b-fp8",
+    "weights_gib": 8.79,
+    "prefill_tokens": 2048,
+    "context": 1024,
+    "prefill_ms": 61.53209686279297,
+    "prefill_tok_s": 33283.44237263232,
+    "decode_b1_ms": 10.88260793685913,
+    "decode_b1_tok_s": 91.88973872825319,
+    "decode_b32_ms": 15.946640014648438,
+    "decode_b32_tok_s": 2006.6923170401471,
+    "graph_replays": 72
+   }
+  ],
+  "peak_gib_before_compare": 21.45,
+  "seconds": {
+   "reference": 198.4,
+   "load": 1.5,
+   "l3_subset": 3.6,
+   "timing": 4.2,
+   "compare": 7.0
+  }
+ }
+}

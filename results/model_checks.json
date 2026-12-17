@@ -1,0 +1,47 @@
+{
+  "qwen3-8b-fp8": {
+    "vocab_size_config": 151936,
+    "layers": 36,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": false,
+    "kv_bytes_per_token_bf16": 147456,
+    "vocab_file_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_vocab": 151669
+  },
+  "qwen3-8b": {
+    "vocab_size_config": 151936,
+    "layers": 36,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": false,
+    "kv_bytes_per_token_bf16": 147456,
+    "vocab_file_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_vocab": 151669
+  },
+  "qwen3-1.7b": {
+    "vocab_size_config": 151936,
+    "layers": 28,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "kv_bytes_per_token_bf16": 114688,
+    "vocab_file_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_vocab": 151669
+  },
+  "qwen3-0.6b": {
+    "vocab_size_config": 151936,
+    "layers": 28,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "kv_bytes_per_token_bf16": 114688,
+    "vocab_file_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_vocab": 151669
+  },
+  "draft_vs_target": {
+    "tokenizer_file_identical": true,
+    "vocab_map_identical": true,
+    "config_vocab_size_equal": true
+  }
+}

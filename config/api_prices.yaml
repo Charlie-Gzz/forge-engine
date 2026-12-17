@@ -1,0 +1,19 @@
+# Hosted API prices for models of similar size (optional comparison table).
+# Each price read from the provider's own page on the date given. Not comparable one to one with Forge's
+# figure: a hosted price pays for hardware, operations and margin; Forge's figure is the electricity of the
+# GPU board alone (config/energy.yaml), with the card already bought.
+checked: 2026-12-12
+prices:
+  - provider: Fireworks AI
+    what: serverless text models of 4B to 16B parameters not listed by name (covers Qwen3-8B and Qwen3-14B)
+    usd_per_m_input: 0.20
+    usd_per_m_output: 0.20
+    source: https://docs.fireworks.ai/serverless/pricing
+  - provider: DeepInfra
+    what: Qwen3-14B
+    usd_per_m_input: 0.12
+    usd_per_m_output: 0.24
+    source: https://deepinfra.com/pricing
+not_found:
+  - OpenRouter's Qwen3-8B page returned 404 on 2026-12-12.
+  - DeepInfra's pricing page did not list Qwen3-8B on 2026-12-12.

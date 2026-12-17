@@ -1,0 +1,21 @@
+{
+  "model": "qwen3-8b-fp8",
+  "requests": 200,
+  "prefix_cache": false,
+  "conditions": {
+    "one_at_a_time": {
+      "concurrency": 1,
+      "requests": 200,
+      "false_alarms": 0,
+      "false_alarm_rate": 0.0,
+      "alarms": []
+    },
+    "steady_8": {
+      "concurrency": 8,
+      "requests": 200,
+      "false_alarms": 0,
+      "false_alarm_rate": 0.0,
+      "alarms": []
+    }
+  }
+}

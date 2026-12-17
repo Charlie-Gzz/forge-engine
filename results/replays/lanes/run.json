@@ -1,0 +1,36 @@
+{
+ "name": "lanes",
+ "title": "Mixed lanes",
+ "blurb": "Interactive chat at 0.5 C over a batch job that keeps 16 requests in flight. Interactive requests go first; batch requests fill the rest of each step and are the first to be paused if interactive ones need room. The batch job is cut off when the recording ends.",
+ "recorded_utc": "2026-12-12T03:17:47Z",
+ "engine": {
+  "num_blocks": 1312,
+  "block_size": 16,
+  "kv_tokens": 20992,
+  "kv_backend": "cpp",
+  "scheduler_backend": "cpp",
+  "kernels": "cuda",
+  "cuda_graphs": true
+ },
+ "workload": "mixed_lanes",
+ "rate_rps": 9.611,
+ "multiple_of_c": 0.5,
+ "span_s": 15.0,
+ "batch_concurrency": 16,
+ "first_rid": 3,
+ "client_statuses": {
+  "ok": 188,
+  "incomplete": 356
+ },
+ "clock": {
+  "offset_s": 0.0002827644348144531,
+  "rtt_s": 0.0005099773406982422,
+  "rounds": 20
+ },
+ "power_source": "NVML_FI_DEV_POWER_INSTANT",
+ "calibration": {
+  "idle_w": 11.037,
+  "w_prefill": 0.02193805769673181,
+  "w_decode": 0.14052331783324928
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "what": "host time per scheduler step (schedule + update) and per KV call, microseconds, median over repeats",
+ "scheduler_config": {
+  "max_batched_tokens": 2048,
+  "max_seqs": 64,
+  "num_blocks": 1312,
+  "block_size": 16
+ },
+ "steps_per_repeat": 9419,
+ "repeats": 5,
+ "scheduler_us_per_step": {
+  "python": 538.17,
+  "cpp-kv": 44.9,
+  "cpp": 17.02
+ },
+ "scheduler_us_per_step_all": {
+  "python": [
+   538.56,
+   539.85,
+   537.94,
+   538.17,
+   535.87
+  ],
+  "cpp-kv": [
+   45.45,
+   44.79,
+   44.82,
+   45.0,
+   44.9
+  ],
+  "cpp": [
+   17.08,
+   17.21,
+   16.95,
+   17.02,
+   16.91
+  ]
+ },
+ "speedup_vs_python": {
+  "python": 1.0,
+  "cpp-kv": 11.99,
+  "cpp": 31.62
+ },
+ "kv_us_per_call": {
+  "python": {
+   "allocate": 0.63,
+   "commit": 0.46,
+   "fork": 1.46,
+   "free": 1.1,
+   "lookup": 47.876
+  },
+  "cpp": {
+   "allocate": 0.12,
+   "commit": 0.33,
+   "fork": 0.31,
+   "free": 0.35,
+   "lookup": 1.08
+  }
+ },
+ "python": "3.12.3",
+ "note": "C++ scheduler times include the Python adapter (syncing Request objects), as the engine uses it."
+}

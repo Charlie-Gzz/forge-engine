@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forge: how it works</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" width="28" height="28" alt="">
+    <h1>Forge</h1>
+    <span class="sub">how it works</span>
+    <nav>
+      <a href="index.html">Replay</a>
+      <a href="results.html">Results</a>
+      <a href="how.html" aria-current="page">How it works</a>
+    </nav>
+  </header>
+  <main class="prose">
+    <p class="blurb">Forge is an LLM inference server with a C++ and CUDA core. It serves Qwen3 models through the
+    OpenAI chat API on one consumer GPU. Every step, the scheduler (C++) picks which requests run and how many
+    tokens each computes, the KV cache manager (C++) finds them memory, the model runner (CUDA kernels) computes
+    one forward pass for all of them, and the sampler picks the next tokens.</p>
+
+    <h2>The parts</h2>
+    <ol class="parts">
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/01-model.md">The model</a>:
+        Qwen3, FP8 weights, and how "correct" is measured against transformers.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/02-kv-cache.md">The KV cache
+        manager</a>: paged memory in blocks of 16 tokens.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/03-scheduler-and-lanes.md">The
+        scheduler and priority lanes</a>: continuous batching, chunked prefill, pausing requests.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/04-prefix-cache.md">The prefix
+        cache</a>: sharing the KV of common prompt starts.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/05-kernels.md">The CUDA
+        kernels</a>: what each one fuses, and how they are checked.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/06-cuda-graphs-and-fp8.md">CUDA
+        graphs and FP8</a>: fewer launches, fewer bytes.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/07-speculative-decoding.md">Speculative
+        decoding</a>: a small model guesses, the big one checks.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/08-glass-box.md">The glass
+        box</a>: why a request was slow, in two sentences.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/09-energy-meter.md">The energy
+        meter</a>: joules per request from one power sensor.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/10-structured-output.md">Structured
+        output</a>: JSON that always parses.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/11-cpp-python-split-and-build.md">The
+        C++/Python split and the build</a>.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/12-tensor-parallelism.md">Tensor
+        parallelism</a>: one model split across two GPUs.</li>
+      <li><a href="https://github.com/Charlie-Gzz/forge-engine/blob/main/docs/guide/13-bigger-model.md">A bigger
+        model</a>: Qwen3-14B on a 96 GB card, same kernels, same checks.</li>
+    </ol>
+
+    <h2>Watch it work</h2>
+    <p>The <a href="index.html">replay</a> plays back recorded runs of the real server: requests moving through the
+    queue, prefill and decode, KV blocks filling and being shared, requests paused when memory runs out, and the
+    energy each one used.</p>
+  </main>
+  <footer>Forge is written from scratch; the ideas it builds on are credited in the guide.</footer>
+</body>
+</html>

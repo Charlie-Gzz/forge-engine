@@ -1,0 +1,24 @@
+{
+  "measured": {
+    "gpu_total_gib": 15.92,
+    "desktop_and_other_processes_gib": 1.92,
+    "cuda_context_gib": 0.32,
+    "outside_torch_allocator_after_prefill_gib": 0.33,
+    "weights_gib": 8.79,
+    "weights_gib_by_dtype": {
+      "BF16": 2.32,
+      "F8_E4M3": 6.47
+    },
+    "prefill_step_tokens": 2048,
+    "prefill_activation_peak_gib": 0.39,
+    "kv_bytes_per_token_bf16": 147456,
+    "kv_bytes_per_token_fp8": 73728
+  },
+  "estimated_until_m9": {
+    "cuda_graph_pools_gib": 0.25
+  },
+  "kv_cache_gib": 4.24,
+  "kv_tokens_bf16": 30859,
+  "kv_tokens_fp8": 61719,
+  "note": "The engine sizes its KV cache from free memory measured at startup, never from this file."
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forge-launcher"
+version = "0.1.0"
+description = "The forge command on the host: runs Forge inside its dev container"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+forge = "forge_launcher:main"
+
+[tool.setuptools]
+packages = ["forge_launcher"]

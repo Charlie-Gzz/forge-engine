@@ -1,0 +1,44 @@
+{
+ "interactive": {
+  "requests": 63,
+  "finished": 63,
+  "errors": 0,
+  "incomplete": 0,
+  "length_mismatch": 0,
+  "offered_rps": 1.05,
+  "ttft_ms": {
+   "p50": 1421.19,
+   "p95": 5630.19,
+   "p99": 6072.86
+  },
+  "itl_ms": {
+   "p50": 14.59,
+   "p95": 163.46,
+   "p99": 194.07
+  },
+  "tpot_ms_mean": 23.52,
+  "output_tok_s": 127.0,
+  "request_rps": 0.992,
+  "goodput_rps": 0.667,
+  "slo_met_frac": 0.6349,
+  "span_s": 63.5,
+  "output_tokens": 8064
+ },
+ "window": {
+  "seconds": 60.0,
+  "tokens_streamed": {
+   "interactive": 7985
+  },
+  "tokens_per_s": {
+   "interactive": 133.1
+  },
+  "gpu_peak_mib": 15697,
+  "gpu_mean_power_w": 239.3,
+  "gpu_energy_j": 14306.7,
+  "j_per_token": 1.7917
+ },
+ "gpu_peak_mib_run": 15697,
+ "prompt_tokens_sum": 410919,
+ "status": "ok",
+ "errors_sample": []
+}

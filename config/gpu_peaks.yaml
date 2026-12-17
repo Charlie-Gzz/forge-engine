@@ -1,0 +1,14 @@
+# Peak rates of the RTX 5080, for percent-of-peak numbers (compute peaks are scaled to the measured clock).
+# Source: NVIDIA RTX Blackwell GPU Architecture whitepaper, Appendix B, Table 4 "GeForce RTX 5080 vs
+# GeForce RTX 4080 vs GeForce RTX 3080 Specs" (pages 49 to 50), read 2026-12-12.
+# https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
+# Footnote 1 of the table: peak rates are based on the GPU boost clock. Tensor figures below are the dense
+# ones (the table's second figure, footnote 2, uses sparsity). Forge's FP8 GEMMs accumulate in FP32.
+rtx_5080:
+  boost_clock_mhz: 2617
+  memory_bandwidth_gb_s: 960  # 30 Gbps GDDR7, 256-bit
+  memory_data_rate_gbps: 30
+  fp8_tensor_tflops_fp32_acc: 225.1
+  fp8_tensor_tflops_fp16_acc: 450.2
+  bf16_tensor_tflops_fp32_acc: 112.6
+  fp32_tflops_non_tensor: 56.3

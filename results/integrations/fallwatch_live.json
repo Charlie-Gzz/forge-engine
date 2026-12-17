@@ -1,0 +1,493 @@
+{
+  "mode": "serve",
+  "environment": {
+    "os": "Windows 11",
+    "gpus": [
+      {
+        "vendor": "nvidia",
+        "name": "NVIDIA GeForce RTX 5080",
+        "driver_version": "621.47",
+        "compute_cap": "12.0",
+        "memory_mb": 16303,
+        "pcie_gen_max": 4
+      }
+    ],
+    "driver_cuda": "13.5",
+    "python": "3.12.16",
+    "interpreter": null,
+    "torch": null,
+    "torch_cuda": null,
+    "torch_hip": null,
+    "torch_arch_list": null,
+    "directml": false,
+    "in_container": false,
+    "vllm": null,
+    "serving_url": "http://127.0.0.1:8000",
+    "command": "http://127.0.0.1:8000"
+  },
+  "findings": [],
+  "measurements": {
+    "polls": 54,
+    "active_polls": 54,
+    "ttft_p50_ms": 325.55,
+    "ttft_p95_ms": 493.68,
+    "itl_p50_ms": 17.71,
+    "itl_p95_ms": 24.66,
+    "output_tps": 1220.1,
+    "requests_per_s": 9.53,
+    "latency_p50_s": 3.3447,
+    "latency_p95_s": 3.5216,
+    "requests_ok": 256,
+    "errors": 0,
+    "shared_prefix_share": 0.0,
+    "median_gpu_util": 95.0,
+    "median_host_cpu": 13.95,
+    "kv_cache_usage_peak": 0.4512,
+    "summary": "Serve: 1220 output tok/s, latency p50 3.34 s, p95 3.52 s, GPU util median 95%, KV cache peak 45%",
+    "config": {
+      "dtype": "bfloat16",
+      "kv_cache_tokens": 27232,
+      "weights_loaded": "True"
+    },
+    "timeline": [
+      {
+        "t": 0.0,
+        "running": 16.0,
+        "waiting": 0.0,
+        "kv": 0.2162,
+        "tokens": 0,
+        "host_cpu": 15.3
+      },
+      {
+        "t": 0.52,
+        "running": 14.0,
+        "waiting": 0.0,
+        "kv": 0.1974,
+        "tokens": 294,
+        "host_cpu": 14.9
+      },
+      {
+        "t": 1.05,
+        "running": 25.0,
+        "waiting": 7.0,
+        "kv": 0.2438,
+        "tokens": 374,
+        "host_cpu": 15.0
+      },
+      {
+        "t": 1.56,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3384,
+        "tokens": 1142,
+        "host_cpu": 13.8
+      },
+      {
+        "t": 2.09,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3572,
+        "tokens": 1942,
+        "host_cpu": 13.3
+      },
+      {
+        "t": 2.61,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3948,
+        "tokens": 2742,
+        "host_cpu": 13.1
+      },
+      {
+        "t": 3.13,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4136,
+        "tokens": 3542,
+        "host_cpu": 14.2
+      },
+      {
+        "t": 3.65,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4512,
+        "tokens": 4310,
+        "host_cpu": 13.5
+      },
+      {
+        "t": 4.17,
+        "running": 16.0,
+        "waiting": 0.0,
+        "kv": 0.1545,
+        "tokens": 4413,
+        "host_cpu": 17.0
+      },
+      {
+        "t": 4.69,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3196,
+        "tokens": 4851,
+        "host_cpu": 13.4
+      },
+      {
+        "t": 5.21,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3572,
+        "tokens": 5651,
+        "host_cpu": 13.3
+      },
+      {
+        "t": 5.73,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.376,
+        "tokens": 6451,
+        "host_cpu": 13.9
+      },
+      {
+        "t": 6.25,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4136,
+        "tokens": 7219,
+        "host_cpu": 13.6
+      },
+      {
+        "t": 6.77,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 7987,
+        "host_cpu": 13.9
+      },
+      {
+        "t": 7.27,
+        "running": 17.0,
+        "waiting": 0.0,
+        "kv": 0.2027,
+        "tokens": 8484,
+        "host_cpu": 14.5
+      },
+      {
+        "t": 7.79,
+        "running": 23.0,
+        "waiting": 0.0,
+        "kv": 0.2244,
+        "tokens": 8593,
+        "host_cpu": 16.6
+      },
+      {
+        "t": 8.3,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3284,
+        "tokens": 9361,
+        "host_cpu": 13.3
+      },
+      {
+        "t": 8.83,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3572,
+        "tokens": 10161,
+        "host_cpu": 14.1
+      },
+      {
+        "t": 9.36,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3948,
+        "tokens": 10961,
+        "host_cpu": 13.6
+      },
+      {
+        "t": 9.87,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 11729,
+        "host_cpu": 14.5
+      },
+      {
+        "t": 10.38,
+        "running": 31.0,
+        "waiting": 0.0,
+        "kv": 0.4371,
+        "tokens": 12497,
+        "host_cpu": 14.1
+      },
+      {
+        "t": 10.9,
+        "running": 17.0,
+        "waiting": 0.0,
+        "kv": 0.1739,
+        "tokens": 12627,
+        "host_cpu": 14.8
+      },
+      {
+        "t": 11.41,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3196,
+        "tokens": 13104,
+        "host_cpu": 13.3
+      },
+      {
+        "t": 11.93,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3572,
+        "tokens": 13904,
+        "host_cpu": 15.0
+      },
+      {
+        "t": 12.44,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.376,
+        "tokens": 14672,
+        "host_cpu": 13.3
+      },
+      {
+        "t": 12.95,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4136,
+        "tokens": 15440,
+        "host_cpu": 14.4
+      },
+      {
+        "t": 13.46,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 16208,
+        "host_cpu": 13.6
+      },
+      {
+        "t": 13.98,
+        "running": 18.0,
+        "waiting": 0.0,
+        "kv": 0.2168,
+        "tokens": 16673,
+        "host_cpu": 16.2
+      },
+      {
+        "t": 14.49,
+        "running": 22.0,
+        "waiting": 0.0,
+        "kv": 0.2156,
+        "tokens": 16816,
+        "host_cpu": 14.7
+      },
+      {
+        "t": 15.0,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3284,
+        "tokens": 17584,
+        "host_cpu": 13.6
+      },
+      {
+        "t": 15.52,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.376,
+        "tokens": 18384,
+        "host_cpu": 13.6
+      },
+      {
+        "t": 16.05,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3948,
+        "tokens": 19163,
+        "host_cpu": 13.7
+      },
+      {
+        "t": 16.56,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 19922,
+        "host_cpu": 13.4
+      },
+      {
+        "t": 17.08,
+        "running": 31.0,
+        "waiting": 0.0,
+        "kv": 0.4371,
+        "tokens": 20719,
+        "host_cpu": 13.7
+      },
+      {
+        "t": 17.61,
+        "running": 18.0,
+        "waiting": 0.0,
+        "kv": 0.188,
+        "tokens": 20819,
+        "host_cpu": 17.3
+      },
+      {
+        "t": 18.12,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3196,
+        "tokens": 21328,
+        "host_cpu": 15.4
+      },
+      {
+        "t": 18.63,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3572,
+        "tokens": 22096,
+        "host_cpu": 14.8
+      },
+      {
+        "t": 19.15,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.376,
+        "tokens": 22896,
+        "host_cpu": 14.1
+      },
+      {
+        "t": 19.67,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4136,
+        "tokens": 23696,
+        "host_cpu": 13.4
+      },
+      {
+        "t": 20.18,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 24432,
+        "host_cpu": 15.1
+      },
+      {
+        "t": 20.69,
+        "running": 18.0,
+        "waiting": 0.0,
+        "kv": 0.2168,
+        "tokens": 24865,
+        "host_cpu": 14.2
+      },
+      {
+        "t": 21.21,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3196,
+        "tokens": 25040,
+        "host_cpu": 14.4
+      },
+      {
+        "t": 21.73,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3384,
+        "tokens": 25840,
+        "host_cpu": 14.2
+      },
+      {
+        "t": 22.24,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.376,
+        "tokens": 26608,
+        "host_cpu": 13.8
+      },
+      {
+        "t": 22.75,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3948,
+        "tokens": 27376,
+        "host_cpu": 13.5
+      },
+      {
+        "t": 23.26,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 28144,
+        "host_cpu": 13.9
+      },
+      {
+        "t": 23.78,
+        "running": 31.0,
+        "waiting": 0.0,
+        "kv": 0.4371,
+        "tokens": 28911,
+        "host_cpu": 13.8
+      },
+      {
+        "t": 24.29,
+        "running": 18.0,
+        "waiting": 0.0,
+        "kv": 0.188,
+        "tokens": 29011,
+        "host_cpu": 15.3
+      },
+      {
+        "t": 24.82,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3196,
+        "tokens": 29520,
+        "host_cpu": 13.4
+      },
+      {
+        "t": 25.33,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.3572,
+        "tokens": 30320,
+        "host_cpu": 14.2
+      },
+      {
+        "t": 25.84,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.376,
+        "tokens": 31088,
+        "host_cpu": 14.0
+      },
+      {
+        "t": 26.35,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4136,
+        "tokens": 31846,
+        "host_cpu": 13.9
+      },
+      {
+        "t": 26.85,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4324,
+        "tokens": 32592,
+        "host_cpu": 13.9
+      },
+      {
+        "t": 27.21,
+        "running": 32.0,
+        "waiting": 0.0,
+        "kv": 0.4512,
+        "tokens": 33061,
+        "host_cpu": 17.1
+      }
+    ]
+  },
+  "redacted": true,
+  "schema": "fallwatch.report/1",
+  "fallwatch_version": "0.1.0",
+  "generated_at": "2026-12-16T14:14:10+00:00",
+  "matrix_as_of": "2026-12-12",
+  "platform": "Windows AMD64"
+}

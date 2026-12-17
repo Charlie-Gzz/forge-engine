@@ -1,0 +1,300 @@
+diff --git a/fallwatch/rules/build.py b/fallwatch/rules/build.py
+index c2b5498..f0f6c8e 100644
+--- a/fallwatch/rules/build.py
++++ b/fallwatch/rules/build.py
+@@ -16,7 +16,7 @@ import yaml
+ from pydantic import BaseModel, ConfigDict, HttpUrl, field_validator
+ 
+ HERE = Path(__file__).parent
+-SOURCES = ["findings.yaml", "nvidia.yaml", "amd.yaml", "backends.yaml", "vllm.yaml"]
++SOURCES = ["findings.yaml", "nvidia.yaml", "amd.yaml", "backends.yaml", "vllm.yaml", "forge.yaml"]
+ 
+ 
+ class Sourced(BaseModel):
+diff --git a/fallwatch/rules/compiled.json b/fallwatch/rules/compiled.json
+index 8cfc052..df3972d 100644
+--- a/fallwatch/rules/compiled.json
++++ b/fallwatch/rules/compiled.json
+@@ -662,6 +662,116 @@
+    "title": "This vLLM version is reported to be slow on this GPU family"
+   }
+  ],
++ "forge_log_patterns": [
++  {
++   "checked_on": "2026-12-12",
++   "key": "dtype",
++   "pattern": "forge: ready on \\S+ \\([^,]+, (\\w+), ",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/server/api.py"
++  },
++  {
++   "checked_on": "2026-12-12",
++   "key": "kv_cache_tokens",
++   "pattern": "forge: ready on .*?, (\\d+) KV tokens",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/server/api.py"
++  },
++  {
++   "checked_on": "2026-12-12",
++   "key": "weights_loaded",
++   "pattern": "forge: ready on ",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/server/api.py"
++  }
++ ],
++ "forge_metrics": [
++  {
++   "aliases": [
++    "forge_engine_running"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape)"
++   ],
++   "name": "requests_running",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_engine_waiting"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape)"
++   ],
++   "name": "requests_waiting",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_engine_kv_usage"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape)"
++   ],
++   "name": "kv_cache_usage",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_engine_preemptions"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape; a gauge that only grows, not a counter)"
++   ],
++   "name": "preemptions",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_prompt_tokens"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape, with _total)"
++   ],
++   "name": "prompt_tokens",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_generation_tokens"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape, with _total)"
++   ],
++   "name": "generation_tokens",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_inter_token_latency_seconds"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape)"
++   ],
++   "name": "inter_token_latency",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  },
++  {
++   "aliases": [
++    "forge_time_to_first_token_seconds"
++   ],
++   "checked_on": "2026-12-12",
++   "checked_versions": [
++    "0.1.0 (scrape)"
++   ],
++   "name": "time_to_first_token",
++   "source_url": "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py"
++  }
++ ],
+  "gfx_targets": [
+   {
+    "checked_on": "2026-11-26",
+@@ -836,7 +946,7 @@
+    "value": "10.3.0"
+   }
+  ],
+- "matrix_as_of": "2026-11-29",
++ "matrix_as_of": "2026-12-12",
+  "native_dtype_min_cc": [
+   {
+    "checked_on": "2026-11-26",
+diff --git a/fallwatch/rules/forge.yaml b/fallwatch/rules/forge.yaml
+new file mode 100644
+index 0000000..ae76f5b
+--- /dev/null
++++ b/fallwatch/rules/forge.yaml
+@@ -0,0 +1,51 @@
++# Forge facts: metric names and startup log lines, so `fallwatch serve` can check a Forge server.
++# Same logical names as vllm.yaml; detectors read both files (Forge's names are tried after vLLM's).
++# Checked against Forge 0.1.0 (forge/obs/metrics.py and forge/server/api.py).
++
++forge_metrics:
++  - name: requests_running
++    aliases: ["forge_engine_running"]
++    checked_versions: ["0.1.0 (scrape)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: requests_waiting
++    aliases: ["forge_engine_waiting"]
++    checked_versions: ["0.1.0 (scrape)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: kv_cache_usage
++    aliases: ["forge_engine_kv_usage"]
++    checked_versions: ["0.1.0 (scrape)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: preemptions
++    aliases: ["forge_engine_preemptions"]
++    checked_versions: ["0.1.0 (scrape; a gauge that only grows, not a counter)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: prompt_tokens
++    aliases: ["forge_prompt_tokens"]
++    checked_versions: ["0.1.0 (scrape, with _total)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: generation_tokens
++    aliases: ["forge_generation_tokens"]
++    checked_versions: ["0.1.0 (scrape, with _total)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: inter_token_latency
++    aliases: ["forge_inter_token_latency_seconds"]
++    checked_versions: ["0.1.0 (scrape)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++  - name: time_to_first_token
++    aliases: ["forge_time_to_first_token_seconds"]
++    checked_versions: ["0.1.0 (scrape)"]
++    source_url: https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/obs/metrics.py
++    checked_on: 2026-12-12
++
++# The one startup line: "forge: ready on URL (served name, dtype, N KV tokens, warm-up S s). Stop with Ctrl+C."
++forge_log_patterns:
++  - {key: dtype, pattern: 'forge: ready on \S+ \([^,]+, (\w+), ', source_url: "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/server/api.py", checked_on: 2026-12-12}
++  - {key: kv_cache_tokens, pattern: 'forge: ready on .*?, (\d+) KV tokens', source_url: "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/server/api.py", checked_on: 2026-12-12}
++  - {key: weights_loaded, pattern: 'forge: ready on ', source_url: "https://github.com/Charlie-Gzz/forge-engine/blob/main/forge/server/api.py", checked_on: 2026-12-12}
+diff --git a/fallwatch/serve/logs.py b/fallwatch/serve/logs.py
+index 6a26c48..6ccc3a0 100644
+--- a/fallwatch/serve/logs.py
++++ b/fallwatch/serve/logs.py
+@@ -1,7 +1,7 @@
+-"""Read a vLLM startup log into a small config dict (standard library only).
++"""Read a vLLM (or Forge) startup log into a small config dict (standard library only).
+ 
+ Log text is data: values are only matched against patterns here and never reach a command.
+-Patterns live in rules/vllm.yaml, with the versions they were checked on.
++Patterns live in rules/vllm.yaml and rules/forge.yaml, with the versions they were checked on.
+ """
+ 
+ from __future__ import annotations
+@@ -30,7 +30,7 @@ CONVERT: dict[str, Callable[[str], Any]] = {
+ def parse(text: str) -> dict[str, Any]:
+     text = ANSI.sub("", text)
+     cfg: dict[str, Any] = {}
+-    for rule in rules.section("vllm_log_patterns"):
++    for rule in [*rules.section("vllm_log_patterns"), *rules.load().get("forge_log_patterns", [])]:
+         key = rule["key"]
+         for m in re.finditer(rule["pattern"], text):
+             raw = m.group(1) if m.groups() else "True"
+diff --git a/fallwatch/serve/metrics.py b/fallwatch/serve/metrics.py
+index e834fda..a85e210 100644
+--- a/fallwatch/serve/metrics.py
++++ b/fallwatch/serve/metrics.py
+@@ -1,4 +1,4 @@
+-"""Parse Prometheus text from a vLLM server (standard library only).
++"""Parse Prometheus text from a vLLM (or Forge) server (standard library only).
+ 
+ Metric names change between vLLM versions, so code asks for a logical name
+ ("kv_cache_usage") and `rules/vllm.yaml` lists every alias, newest first.
+@@ -33,9 +33,14 @@ def parse(text: str) -> dict[str, list[tuple[dict[str, str], float]]]:
+     return out
+ 
+ 
++METRIC_SECTIONS = ("vllm_metrics", "forge_metrics")  # vLLM's names first, then Forge's (rules/forge.yaml)
++
++
+ def aliases(logical: str) -> list[str]:
+-    entry = next(m for m in rules.section("vllm_metrics") if m["name"] == logical)
+-    return entry["aliases"]
++    out: list[str] = []
++    for section in METRIC_SECTIONS:
++        out += next((m["aliases"] for m in rules.load().get(section, []) if m["name"] == logical), [])
++    return out
+ 
+ 
+ def value(parsed: dict[str, Any], logical: str) -> float | None:
+diff --git a/tests/test_serve_forge.py b/tests/test_serve_forge.py
+new file mode 100644
+index 0000000..85a15d9
+--- /dev/null
++++ b/tests/test_serve_forge.py
+@@ -0,0 +1,44 @@
++"""A Forge server's scrape and startup line map onto the same logical names as vLLM's (rules/forge.yaml)."""
++
++from fallwatch.serve import logs, metrics
++
++SCRAPE = """\
++# HELP forge_engine_running Requests running in the engine
++forge_engine_running 6.0
++forge_engine_waiting 2.0
++forge_engine_kv_usage 0.75
++forge_engine_preemptions 3.0
++forge_prompt_tokens_total 1200.0
++forge_generation_tokens_total 800.0
++forge_time_to_first_token_seconds_bucket{lane="interactive",le="0.1"} 4.0
++forge_time_to_first_token_seconds_bucket{lane="interactive",le="+Inf"} 5.0
++forge_time_to_first_token_seconds_count{lane="interactive"} 5.0
++forge_time_to_first_token_seconds_sum{lane="interactive"} 0.9
++"""
++
++READY = (
++    "forge: loading /models/qwen3-8b-fp8; will serve on http://127.0.0.1:8000\n"
++    "forge: ready on http://127.0.0.1:8000 (qwen3-8b-fp8, bfloat16, 71840 KV tokens, warm-up 12.5 s). "
++    "Stop with Ctrl+C.\n"
++)
++
++
++def test_forge_metrics_fill_the_detectors_snapshot():
++    snap = metrics.snapshot(metrics.parse(SCRAPE), t=1.0)
++    assert snap["running"] == 6 and snap["waiting"] == 2
++    assert snap["kv_usage"] == 0.75 and snap["preemptions"] == 3
++    assert snap["prompt_tokens"] == 1200 and snap["generation_tokens"] == 800
++    ttft = metrics.histogram(metrics.parse(SCRAPE), "time_to_first_token")
++    assert ttft is not None and ttft["count"] == 5
++
++
++def test_vllm_names_still_come_first():
++    assert metrics.aliases("requests_running")[0] == "vllm:num_requests_running"
++    assert "forge_engine_running" in metrics.aliases("requests_running")
++
++
++def test_forge_startup_line():
++    cfg = logs.parse(READY)
++    assert cfg["dtype"] == "bfloat16"
++    assert cfg["kv_cache_tokens"] == 71840
++    assert cfg["weights_loaded"] == "True"  # a pattern with no group stores the text "True", as for vLLM

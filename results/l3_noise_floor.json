@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-12-10T20:20:59Z",
+  "transformers": "5.27.0",
+  "torch": "2.14.1+cu130",
+  "prompts_sha": "29813c1e0719",
+  "positions_per_prompt": 64,
+  "batch": 8,
+  "floors": {
+    "bf16": {
+      "model": "qwen3-1.7b",
+      "positions": 1024,
+      "top1_disagree_pct": 0.6836,
+      "mean_kl": 0.001122632180340588,
+      "p99_kl": 0.014924734830856323,
+      "max_kl": 0.05549652874469757
+    },
+    "fp8": {
+      "model": "qwen3-8b-fp8",
+      "positions": 1024,
+      "top1_disagree_pct": 2.0508,
+      "mean_kl": 0.01047141756862402,
+      "p99_kl": 0.12654206156730652,
+      "max_kl": 0.4872152507305145
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "level": 1,
+ "multiple_of_c": 0.25,
+ "rate_rps": 4.8055,
+ "run": "r2",
+ "engine_facts": {
+  "image_id": "sha256:d3409a0da66a017062bea472bb10b911743c295d8b040c68e15e18aa5439bbb9",
+  "model": "qwen3-8b-fp8",
+  "dtype": "bfloat16",
+  "fp8_weights": true,
+  "num_blocks": 1312,
+  "block_size": 16,
+  "kv_tokens": 20992,
+  "max_model_len": 8192,
+  "kv_backend": "cpp",
+  "scheduler_backend": "cpp",
+  "kernels": "cuda",
+  "cuda_graphs": true,
+  "fp8_gemm": true,
+  "prefill_kernel": true,
+  "cutlass_gemm": true,
+  "vocab_size": 151936,
+  "glass_box": true,
+  "structured_output": true,
+  "speculative": false,
+  "spec_k": null,
+  "warmup_s": 8.77
+ },
+ "startup_s": 15.0,
+ "gpu_used_mib_before_engine": 829,
+ "natural_stop": false,
+ "prompts_reused_after_restart": false,
+ "engine": "forge_cpp__no_prefix_cache",
+ "workload": "chat",
+ "workload_sha256": "066c94cafa0efe354eed389a865e08cfae8f688acdaff535aacff4db1f914eba",
+ "mode": "open",
+ "window": {
+  "warmup_s": 20,
+  "measure_s": 60,
+  "drain_s": 120
+ },
+ "slo": {
+  "ttft_s": 2.0,
+  "tpot_s": 0.1
+ },
+ "requests_sent": 384,
+ "started_utc": "2026-12-12T14:01:47Z",
+ "commit": "033e697+dirty",
+ "status": "ok",
+ "finished_utc": "2026-12-12T14:03:14Z"
+}

@@ -1,0 +1,43 @@
+{
+ "level": 2,
+ "multiple_of_c": 0.75,
+ "rate_rps": 14.4165,
+ "run": "r3",
+ "engine_facts": {
+  "image_id": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+  "version": "0.34.0",
+  "kv_cache_blocks": "448",
+  "kv_cache_tokens": "28,672",
+  "max_concurrency_at_max_len": "3.50",
+  "weights_gib": "8.8",
+  "linear_kernel": "CutlassFP8ScaledMMLinearKernel / CompressedTensorsW8A8Fp8",
+  "attention_backend": "FLASH_ATTN",
+  "prefix_caching": "True",
+  "chunked_prefill": "True",
+  "cuda_graph_mode": "FULL_AND_PIECEWISE",
+  "kv_cache_dtype": "auto",
+  "non_default_args": "{'model_tag': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'host': '0.0.0.0', 'model': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'revision': '890802947aff79ff55e36f966e60a332a61e52cb', 'max_model_len': 8192, 'gpu_memory_utilization': 0.85, 'max_num_batched_tokens': 2048, 'max_num_seqs': 64}"
+ },
+ "startup_s": 107.5,
+ "gpu_used_mib_before_engine": 1638,
+ "natural_stop": false,
+ "prompts_reused_after_restart": true,
+ "engine": "vllm_matched",
+ "workload": "mixed_lanes",
+ "workload_sha256": "ed3229d4709da381a716c9c414a01fa5ba4aa8a9a2db63386002edb3a147ea3e",
+ "mode": "mixed",
+ "window": {
+  "warmup_s": 20,
+  "measure_s": 60,
+  "drain_s": 120
+ },
+ "slo": {
+  "ttft_s": 2.0,
+  "tpot_s": 0.1
+ },
+ "requests_sent": 1553,
+ "started_utc": "2026-12-11T16:45:45Z",
+ "commit": "07bad48",
+ "status": "ok",
+ "finished_utc": "2026-12-11T16:48:50Z"
+}

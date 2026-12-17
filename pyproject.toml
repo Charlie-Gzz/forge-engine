@@ -1,0 +1,42 @@
+# Forge: Python package `forge` plus the C++/CUDA extensions built by CMake (scikit-build-core).
+# In the dev container: `uv pip install --no-build-isolation -e .` (torch and nanobind come from the
+# container's venv, so the build must not run in an isolated environment).
+# Host-only build (no CUDA): add `-C cmake.define.FORGE_BUILD_OPS=OFF`.
+
+[build-system]
+requires = ["scikit-build-core==1.1.2", "nanobind==3.1.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "forge-engine"
+version = "0.1.0"
+description = "LLM inference engine with a C++ and CUDA core"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []  # pinned in docker/requirements-dev.txt (container) and requirements-ci.txt (CI)
+
+[project.scripts]
+forge = "forge.cli:main"
+
+[tool.scikit-build]
+minimum-version = "build-system.requires"
+cmake.version = ">=3.26"
+ninja.version = ">=1.10"
+wheel.packages = ["forge"]
+wheel.exclude = ["**/__pycache__"]
+editable.rebuild = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["launcher"]  # the host launcher is its own package (tests/unit/test_launcher.py)
+addopts = "-q -p no:cacheprovider"
+timeout = 1800
+markers = ["gpu: needs a CUDA GPU and downloaded models (not run in CI)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["workdirs", "launch"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

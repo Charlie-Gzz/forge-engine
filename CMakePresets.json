@@ -1,0 +1,69 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {"major": 3, "minor": 26, "patch": 0},
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {"FORGE_BUILD_TESTS": "ON"}
+    },
+    {
+      "name": "dev",
+      "inherits": "base",
+      "displayName": "RelWithDebInfo, all targets, -lineinfo for Nsight",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "RelWithDebInfo", "CMAKE_CXX_COMPILER_LAUNCHER": "ccache",
+                         "CMAKE_CUDA_COMPILER_LAUNCHER": "ccache"}
+    },
+    {
+      "name": "release",
+      "inherits": "base",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}
+    },
+    {
+      "name": "host",
+      "hidden": true,
+      "inherits": "base",
+      "cacheVariables": {"FORGE_BUILD_OPS": "OFF", "FORGE_BUILD_PYTHON": "OFF", "FORGE_WERROR": "ON"}
+    },
+    {
+      "name": "ci",
+      "inherits": "host",
+      "displayName": "Host core with GCC (CI)",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "CMAKE_CXX_COMPILER": "g++"}
+    },
+    {
+      "name": "ci-clang",
+      "inherits": "host",
+      "displayName": "Host core with Clang (CI)",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "CMAKE_CXX_COMPILER": "clang++"}
+    },
+    {
+      "name": "asan",
+      "inherits": "host",
+      "displayName": "Host core with ASan + UBSan (Clang)",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "CMAKE_CXX_COMPILER": "clang++", "FORGE_SANITIZE": "address,undefined"}
+    },
+    {
+      "name": "tsan",
+      "inherits": "host",
+      "displayName": "Host core with TSan (Clang)",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "CMAKE_CXX_COMPILER": "clang++", "FORGE_SANITIZE": "thread"}
+    }
+  ],
+  "buildPresets": [
+    {"name": "dev", "configurePreset": "dev"},
+    {"name": "release", "configurePreset": "release"},
+    {"name": "ci", "configurePreset": "ci"},
+    {"name": "ci-clang", "configurePreset": "ci-clang"},
+    {"name": "asan", "configurePreset": "asan"},
+    {"name": "tsan", "configurePreset": "tsan"}
+  ],
+  "testPresets": [
+    {"name": "ci", "configurePreset": "ci", "output": {"outputOnFailure": true}},
+    {"name": "ci-clang", "configurePreset": "ci-clang", "output": {"outputOnFailure": true}},
+    {"name": "asan", "configurePreset": "asan", "output": {"outputOnFailure": true}},
+    {"name": "tsan", "configurePreset": "tsan", "output": {"outputOnFailure": true}}
+  ]
+}

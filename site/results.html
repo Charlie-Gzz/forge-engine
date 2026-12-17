@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forge: results</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" width="28" height="28" alt="">
+    <h1>Forge</h1>
+    <span class="sub">results</span>
+    <nav>
+      <a href="index.html">Replay</a>
+      <a href="results.html" aria-current="page">Results</a>
+      <a href="how.html">How it works</a>
+    </nav>
+  </header>
+  <main>
+    <p class="blurb">One RTX 5080 (16 GB), Qwen3-8B FP8-dynamic (llama.cpp: Q8_0), every engine with the same 8,192-token context and 20,992 KV tokens, the same prompts and arrival times, median of 3 runs. Chat p95 TTFT: vLLM is more than 10% faster at 6 of 6 load levels (0.1C, 0.25C, 0.5C, 0.75C, 1.0C, 1.25C).</p>
+    <div class="tiles"><div class="tile"><div class="label">Peak goodput, Forge C++/CUDA vs vLLM</div><div class="value">4.8 vs 14.4 req/s</div></div><div class="tile"><div class="label">Throughput at 1.25C, Forge vs vLLM</div><div class="value">1,866 vs 3,740 tok/s</div></div><div class="tile"><div class="label">p95 TTFT at 0.1C, Forge vs vLLM</div><div class="value">47 vs 37 ms</div></div></div>
+    <div class="grid">
+<figure class="panel wide"><img src="charts/m4_chat_latency_throughput.svg" alt="Chat workload: p95 time to first token (log scale) and output tokens per second by offered load, five engines."><figcaption>Chat workload: p95 time to first token (log scale) and output tokens per second by offered load, five engines.</figcaption></figure>
+<figure class="panel wide"><img src="charts/m4_chat_goodput.svg" alt="Goodput: requests per second that met the SLO (TTFT at most 2 s, time per output token at most 100 ms)."><figcaption>Goodput: requests per second that met the SLO (TTFT at most 2 s, time per output token at most 100 ms).</figcaption></figure>
+<figure class="panel wide"><img src="charts/m4_workloads_ttft.svg" alt="p95 time to first token on the other workloads (shared prefix, no sharing, long prompt) by load level."><figcaption>p95 time to first token on the other workloads (shared prefix, no sharing, long prompt) by load level.</figcaption></figure>
+<figure class="panel wide"><img src="charts/host_overhead.svg" alt="Host CPU time per scheduler step: 538 µs in Python, 17 µs in C++ (32x less)."><figcaption>Host CPU time per scheduler step: 538 µs in Python, 17 µs in C++ (32x less).</figcaption></figure>
+<figure class="panel wide"><img src="charts/ablation.svg" alt="One feature switched off at a time, five benchmark points: how much worse (or better) the engine is without it."><figcaption>One feature switched off at a time, five benchmark points: how much worse (or better) the engine is without it.</figcaption></figure>
+<figure class="panel wide"><img src="charts/lanes_ttft_batch.svg" alt="Priority lanes: interactive p95 TTFT and batch-job throughput, with and without lanes, under mixed load."><figcaption>Priority lanes: interactive p95 TTFT and batch-job throughput, with and without lanes, under mixed load.</figcaption></figure>
+<figure class="panel wide"><img src="charts/prefix_cache.svg" alt="Prefix caching: p95 time to first token with a shared system prompt and without."><figcaption>Prefix caching: p95 time to first token with a shared system prompt and without.</figcaption></figure>
+<figure class="panel wide"><img src="charts/correctness.svg" alt="Correctness: top-1 disagreement and KL against transformers, with the frozen limits."><figcaption>Correctness: top-1 disagreement and KL against transformers, with the frozen limits.</figcaption></figure>
+<figure class="panel wide"><img src="charts/kernels.svg" alt="Forge&#x27;s CUDA kernels against the card&#x27;s peak bandwidth or compute, CUTLASS and cuBLAS."><figcaption>Forge&#x27;s CUDA kernels against the card&#x27;s peak bandwidth or compute, CUTLASS and cuBLAS.</figcaption></figure>
+<figure class="panel wide"><img src="charts/speculative.svg" alt="Speculative decoding by load, at the same KV cache size, and the first run that did not fit in memory."><figcaption>Speculative decoding by load, at the same KV cache size, and the first run that did not fit in memory.</figcaption></figure>
+<figure class="panel wide"><img src="charts/energy.svg" alt="GPU board energy per output token by load, every engine."><figcaption>GPU board energy per output token by load, every engine.</figcaption></figure>
+<figure class="panel wide"><img src="charts/tensor_parallel.svg" alt="Tensor parallelism on two L4 GPUs: speedup of TP=2 over TP=1 per step type."><figcaption>Tensor parallelism on two L4 GPUs: speedup of TP=2 over TP=1 per step type.</figcaption></figure>
+    </div>
+    <details class="table" open>
+      <summary>Chat workload, every engine and load level</summary>
+      <table><tr><th>engine</th><th>load</th><th>p95 TTFT (ms)</th><th>p95 ITL (ms)</th><th>output tok/s</th><th>goodput (req/s)</th></tr><tr><td>Forge (C++/CUDA)</td><td>0.1C (1.92 req/s)</td><td>47</td><td>17.8</td><td>394</td><td>1.92</td></tr><tr><td>Forge (C++/CUDA)</td><td>0.25C (4.81 req/s)</td><td>54</td><td>23.1</td><td>920</td><td>4.80</td></tr><tr><td>Forge (C++/CUDA)</td><td>0.5C (9.61 req/s)</td><td>12,880</td><td>33.5</td><td>1,522</td><td>3.82</td></tr><tr><td>Forge (C++/CUDA)</td><td>0.75C (14.42 req/s)</td><td>23,806</td><td>34.9</td><td>2,012</td><td>0.00</td></tr><tr><td>Forge (C++/CUDA)</td><td>1.0C (19.22 req/s)</td><td>65,441</td><td>35.4</td><td>1,946</td><td>0.00</td></tr><tr><td>Forge (C++/CUDA)</td><td>1.25C (24.03 req/s)</td><td>103,817</td><td>35.7</td><td>1,866</td><td>0.00</td></tr><tr><td>Forge (Python reference)</td><td>0.1C (1.92 req/s)</td><td>34,970</td><td>287.0</td><td>169</td><td>0.00</td></tr><tr><td>Forge (Python reference)</td><td>0.25C (4.81 req/s)</td><td>did not finish</td><td>293.4</td><td>77</td><td>0.00</td></tr><tr><td>Forge (Python reference)</td><td>0.5C (9.61 req/s)</td><td>did not finish</td><td>289.6</td><td>13</td><td>0.00</td></tr><tr><td>Forge (Python reference)</td><td>0.75C (14.42 req/s)</td><td>did not finish</td><td>-</td><td>-</td><td>0.00</td></tr><tr><td>Forge (Python reference)</td><td>1.0C (19.22 req/s)</td><td>did not finish</td><td>-</td><td>-</td><td>0.00</td></tr><tr><td>Forge (Python reference)</td><td>1.25C (24.03 req/s)</td><td>did not finish</td><td>-</td><td>-</td><td>0.00</td></tr><tr><td>vLLM 0.34 (defaults)</td><td>0.1C (1.92 req/s)</td><td>37</td><td>11.8</td><td>410</td><td>1.92</td></tr><tr><td>vLLM 0.34 (defaults)</td><td>0.25C (4.81 req/s)</td><td>42</td><td>13.2</td><td>950</td><td>4.80</td></tr><tr><td>vLLM 0.34 (defaults)</td><td>0.5C (9.61 req/s)</td><td>82</td><td>27.7</td><td>1,915</td><td>9.62</td></tr><tr><td>vLLM 0.34 (defaults)</td><td>0.75C (14.42 req/s)</td><td>60</td><td>20.1</td><td>2,883</td><td>14.42</td></tr><tr><td>vLLM 0.34 (defaults)</td><td>1.0C (19.22 req/s)</td><td>4,385</td><td>55.4</td><td>3,854</td><td>11.42</td></tr><tr><td>vLLM 0.34 (defaults)</td><td>1.25C (24.03 req/s)</td><td>21,913</td><td>56.8</td><td>3,740</td><td>0.00</td></tr><tr><td>vLLM 0.34 (Forge&#x27;s limits)</td><td>0.1C (1.92 req/s)</td><td>37</td><td>11.8</td><td>409</td><td>1.92</td></tr><tr><td>vLLM 0.34 (Forge&#x27;s limits)</td><td>0.25C (4.81 req/s)</td><td>43</td><td>13.2</td><td>949</td><td>4.80</td></tr><tr><td>vLLM 0.34 (Forge&#x27;s limits)</td><td>0.5C (9.61 req/s)</td><td>2,479</td><td>22.2</td><td>1,853</td><td>8.28</td></tr><tr><td>vLLM 0.34 (Forge&#x27;s limits)</td><td>0.75C (14.42 req/s)</td><td>62</td><td>20.2</td><td>2,882</td><td>14.42</td></tr><tr><td>vLLM 0.34 (Forge&#x27;s limits)</td><td>1.0C (19.22 req/s)</td><td>9,519</td><td>24.3</td><td>3,561</td><td>0.57</td></tr><tr><td>vLLM 0.34 (Forge&#x27;s limits)</td><td>1.25C (24.03 req/s)</td><td>29,678</td><td>24.3</td><td>3,422</td><td>0.00</td></tr><tr><td>llama.cpp (Q8_0)</td><td>0.1C (1.92 req/s)</td><td>163</td><td>16.6</td><td>410</td><td>1.92</td></tr><tr><td>llama.cpp (Q8_0)</td><td>0.25C (4.81 req/s)</td><td>135</td><td>69.2</td><td>899</td><td>4.80</td></tr><tr><td>llama.cpp (Q8_0)</td><td>0.5C (9.61 req/s)</td><td>62,623</td><td>94.9</td><td>927</td><td>0.00</td></tr><tr><td>llama.cpp (Q8_0)</td><td>0.75C (14.42 req/s)</td><td>did not finish</td><td>128.4</td><td>511</td><td>0.00</td></tr><tr><td>llama.cpp (Q8_0)</td><td>1.0C (19.22 req/s)</td><td>did not finish</td><td>150.1</td><td>272</td><td>0.00</td></tr><tr><td>llama.cpp (Q8_0)</td><td>1.25C (24.03 req/s)</td><td>did not finish</td><td>152.1</td><td>99</td><td>0.00</td></tr></table>
+    </details>
+  </main>
+  <footer>Generated by bench/site_results.py from the result files in results/. Method: load levels are multiples
+  of C, vLLM's chat capacity on this card; SLO: p95 TTFT at most 2 s and time per output token at most 100 ms.
+  </footer>
+</body>
+</html>

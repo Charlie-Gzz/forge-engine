@@ -1,0 +1,43 @@
+{
+ "level": 1,
+ "multiple_of_c": 0.75,
+ "rate_rps": 3.3818,
+ "run": "r1",
+ "engine_facts": {
+  "image_id": "sha256:d3409a0da66a017062bea472bb10b911743c295d8b040c68e15e18aa5439bbb9",
+  "model": "qwen3-8b-fp8",
+  "dtype": "bfloat16",
+  "fp8_weights": true,
+  "num_blocks": 1312,
+  "block_size": 16,
+  "kv_tokens": 20992,
+  "max_model_len": 8192,
+  "kv_backend": "python",
+  "scheduler_backend": "python",
+  "kernels": "reference",
+  "vocab_size": 151936,
+  "warmup_s": 15.01
+ },
+ "startup_s": 21.1,
+ "gpu_used_mib_before_engine": 1874,
+ "natural_stop": false,
+ "prompts_reused_after_restart": false,
+ "engine": "forge_py",
+ "workload": "shared_prefix",
+ "workload_sha256": "86a2e586a9444f701ccf6ea2c2009a58fb485a1f3cd9bb397a1f9f4fcd3acd82",
+ "mode": "open",
+ "window": {
+  "warmup_s": 20,
+  "measure_s": 60,
+  "drain_s": 120
+ },
+ "slo": {
+  "ttft_s": 2.0,
+  "tpot_s": 0.1
+ },
+ "requests_sent": 271,
+ "started_utc": "2026-12-11T08:08:05Z",
+ "commit": "1490001+dirty",
+ "status": "ok",
+ "finished_utc": "2026-12-11T08:11:25Z"
+}

@@ -1,0 +1,437 @@
+{
+ "recorded_utc": "2026-12-12T22:32:56Z",
+ "gpu": "NVIDIA GeForce RTX 5080",
+ "torch": "2.14.1+cu130",
+ "dtype": "bfloat16",
+ "method": "CUDA events, median of 50 calls after 10 warm-ups, 256 MB written before each call to flush L2; reference = the PyTorch code the kernel replaces",
+ "rows": [
+  {
+   "kernel": "rms_norm",
+   "shape": "1x4096",
+   "forge_ms": 0.0049,
+   "pytorch_ms": 0.0224,
+   "speedup": 4.53,
+   "forge_gb_s": 3.3
+  },
+  {
+   "kernel": "fused_add_rms_norm",
+   "shape": "1x4096",
+   "forge_ms": 0.0048,
+   "pytorch_ms": 0.0246,
+   "speedup": 5.13,
+   "forge_gb_s": 6.8
+  },
+  {
+   "kernel": "silu_mul",
+   "shape": "1x12288",
+   "forge_ms": 0.0048,
+   "pytorch_ms": 0.0068,
+   "speedup": 1.42,
+   "forge_gb_s": 15.5
+  },
+  {
+   "kernel": "qk_norm_rope",
+   "shape": "1 tokens",
+   "forge_ms": 0.0048,
+   "pytorch_ms": 0.2331,
+   "speedup": 48.9,
+   "forge_gb_s": 4.3
+  },
+  {
+   "kernel": "rms_norm",
+   "shape": "16x4096",
+   "forge_ms": 0.0089,
+   "pytorch_ms": 0.0331,
+   "speedup": 3.72,
+   "forge_gb_s": 29.5
+  },
+  {
+   "kernel": "fused_add_rms_norm",
+   "shape": "16x4096",
+   "forge_ms": 0.007,
+   "pytorch_ms": 0.031,
+   "speedup": 4.46,
+   "forge_gb_s": 75.3
+  },
+  {
+   "kernel": "silu_mul",
+   "shape": "16x12288",
+   "forge_ms": 0.0068,
+   "pytorch_ms": 0.0089,
+   "speedup": 1.29,
+   "forge_gb_s": 172.3
+  },
+  {
+   "kernel": "qk_norm_rope",
+   "shape": "16 tokens",
+   "forge_ms": 0.0048,
+   "pytorch_ms": 0.2491,
+   "speedup": 51.89,
+   "forge_gb_s": 68.3
+  },
+  {
+   "kernel": "rms_norm",
+   "shape": "64x4096",
+   "forge_ms": 0.0067,
+   "pytorch_ms": 0.0308,
+   "speedup": 4.59,
+   "forge_gb_s": 156.0
+  },
+  {
+   "kernel": "fused_add_rms_norm",
+   "shape": "64x4096",
+   "forge_ms": 0.0068,
+   "pytorch_ms": 0.0344,
+   "speedup": 5.05,
+   "forge_gb_s": 307.7
+  },
+  {
+   "kernel": "silu_mul",
+   "shape": "64x12288",
+   "forge_ms": 0.0148,
+   "pytorch_ms": 0.0109,
+   "speedup": 0.74,
+   "forge_gb_s": 318.5
+  },
+  {
+   "kernel": "qk_norm_rope",
+   "shape": "64 tokens",
+   "forge_ms": 0.0068,
+   "pytorch_ms": 0.26,
+   "speedup": 38.15,
+   "forge_gb_s": 192.3
+  },
+  {
+   "kernel": "rms_norm",
+   "shape": "2048x4096",
+   "forge_ms": 0.0413,
+   "pytorch_ms": 0.1888,
+   "speedup": 4.57,
+   "forge_gb_s": 812.5
+  },
+  {
+   "kernel": "fused_add_rms_norm",
+   "shape": "2048x4096",
+   "forge_ms": 0.0807,
+   "pytorch_ms": 0.2283,
+   "speedup": 2.83,
+   "forge_gb_s": 831.5
+  },
+  {
+   "kernel": "silu_mul",
+   "shape": "2048x12288",
+   "forge_ms": 0.2401,
+   "pytorch_ms": 0.2977,
+   "speedup": 1.24,
+   "forge_gb_s": 628.9
+  },
+  {
+   "kernel": "qk_norm_rope",
+   "shape": "2048 tokens",
+   "forge_ms": 0.0562,
+   "pytorch_ms": 0.5325,
+   "speedup": 9.48,
+   "forge_gb_s": 746.8
+  },
+  {
+   "kernel": "paged_decode_attention",
+   "shape": "1 seqs x 512 ctx",
+   "forge_ms": 0.0765,
+   "pytorch_ms": 0.084,
+   "speedup": 1.1,
+   "forge_gb_s": 27.4
+  },
+  {
+   "kernel": "paged_decode_attention",
+   "shape": "1 seqs x 8192 ctx",
+   "forge_ms": 0.1604,
+   "pytorch_ms": 0.4468,
+   "speedup": 2.79,
+   "forge_gb_s": 209.2
+  },
+  {
+   "kernel": "paged_decode_attention",
+   "shape": "16 seqs x 2048 ctx",
+   "forge_ms": 0.394,
+   "pytorch_ms": 1.9401,
+   "speedup": 4.92,
+   "forge_gb_s": 340.7
+  },
+  {
+   "kernel": "paged_decode_attention",
+   "shape": "64 seqs x 512 ctx",
+   "forge_ms": 0.398,
+   "pytorch_ms": 5.7467,
+   "speedup": 14.44,
+   "forge_gb_s": 337.2
+  },
+  {
+   "kernel": "paged_decode_attention",
+   "shape": "64 seqs x 2048 ctx",
+   "forge_ms": 1.2643,
+   "pytorch_ms": 7.8099,
+   "speedup": 6.18,
+   "forge_gb_s": 424.6
+  },
+  {
+   "kernel": "sample",
+   "shape": "1 rows, greedy",
+   "forge_ms": 0.0686,
+   "pytorch_ms": 0.0609,
+   "speedup": 0.89
+  },
+  {
+   "kernel": "sample",
+   "shape": "1 rows, t=0.8, top_k=50, top_p=0.95",
+   "forge_ms": 1.4053,
+   "pytorch_ms": 0.6797,
+   "speedup": 0.48
+  },
+  {
+   "kernel": "sample",
+   "shape": "64 rows, greedy",
+   "forge_ms": 0.168,
+   "pytorch_ms": 2.7356,
+   "speedup": 16.28
+  },
+  {
+   "kernel": "sample",
+   "shape": "64 rows, t=0.8, top_k=50, top_p=0.95",
+   "forge_ms": 1.4726,
+   "pytorch_ms": 44.1988,
+   "speedup": 30.01
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "1 tokens, 4096x4096",
+   "forge_ms": 0.0435,
+   "pytorch_ms": 0.0564,
+   "speedup": 1.3,
+   "forge_gb_s": 385.6
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "1 tokens, 1024x4096",
+   "forge_ms": 0.0171,
+   "pytorch_ms": 0.0537,
+   "speedup": 3.15,
+   "forge_gb_s": 245.9
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "1 tokens, 12288x4096",
+   "forge_ms": 0.1009,
+   "pytorch_ms": 0.1327,
+   "speedup": 1.31,
+   "forge_gb_s": 498.6
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "1 tokens, 4096x12288",
+   "forge_ms": 0.1011,
+   "pytorch_ms": 0.1113,
+   "speedup": 1.1,
+   "forge_gb_s": 498.1
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "16 tokens, 4096x4096",
+   "forge_ms": 0.0457,
+   "pytorch_ms": 0.0609,
+   "speedup": 1.33,
+   "forge_gb_s": 367.1
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "16 tokens, 1024x4096",
+   "forge_ms": 0.0191,
+   "pytorch_ms": 0.0589,
+   "speedup": 3.08,
+   "forge_gb_s": 219.6
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "16 tokens, 12288x4096",
+   "forge_ms": 0.101,
+   "pytorch_ms": 0.1364,
+   "speedup": 1.35,
+   "forge_gb_s": 498.2
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "16 tokens, 4096x12288",
+   "forge_ms": 0.1072,
+   "pytorch_ms": 0.1142,
+   "speedup": 1.07,
+   "forge_gb_s": 469.4
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "64 tokens, 4096x4096",
+   "forge_ms": 0.058,
+   "pytorch_ms": 0.0651,
+   "speedup": 1.12,
+   "forge_gb_s": 289.0
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "64 tokens, 1024x4096",
+   "forge_ms": 0.0232,
+   "pytorch_ms": 0.0637,
+   "speedup": 2.74,
+   "forge_gb_s": 180.8
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "64 tokens, 12288x4096",
+   "forge_ms": 0.1314,
+   "pytorch_ms": 0.1386,
+   "speedup": 1.05,
+   "forge_gb_s": 383.1
+  },
+  {
+   "kernel": "fp8_linear",
+   "shape": "64 tokens, 4096x12288",
+   "forge_ms": 0.1297,
+   "pytorch_ms": 0.1183,
+   "speedup": 0.91,
+   "forge_gb_s": 388.1
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "128 tokens, 4096x4096",
+   "forge_ms": 0.06,
+   "pytorch_ms": 0.0694,
+   "speedup": 1.16,
+   "forge_tflops": 71.6,
+   "pytorch_tflops": 61.9
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "128 tokens, 1024x4096",
+   "forge_ms": 0.058,
+   "pytorch_ms": 0.0677,
+   "speedup": 1.17,
+   "forge_tflops": 18.5,
+   "pytorch_tflops": 15.9
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "128 tokens, 12288x4096",
+   "forge_ms": 0.1133,
+   "pytorch_ms": 0.1451,
+   "speedup": 1.28,
+   "forge_tflops": 113.7,
+   "pytorch_tflops": 88.8
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "128 tokens, 4096x12288",
+   "forge_ms": 0.1563,
+   "pytorch_ms": 0.1327,
+   "speedup": 0.85,
+   "forge_tflops": 82.4,
+   "pytorch_tflops": 97.1
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "512 tokens, 4096x4096",
+   "forge_ms": 0.1133,
+   "pytorch_ms": 0.1581,
+   "speedup": 1.4,
+   "forge_tflops": 151.6,
+   "pytorch_tflops": 108.7
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "512 tokens, 1024x4096",
+   "forge_ms": 0.0641,
+   "pytorch_ms": 0.0886,
+   "speedup": 1.38,
+   "forge_tflops": 67.0,
+   "pytorch_tflops": 48.5
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "512 tokens, 12288x4096",
+   "forge_ms": 0.2567,
+   "pytorch_ms": 0.3012,
+   "speedup": 1.17,
+   "forge_tflops": 200.8,
+   "pytorch_tflops": 171.1
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "512 tokens, 4096x12288",
+   "forge_ms": 0.3199,
+   "pytorch_ms": 0.4178,
+   "speedup": 1.31,
+   "forge_tflops": 161.1,
+   "pytorch_tflops": 123.4
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "2048 tokens, 4096x4096",
+   "forge_ms": 0.3732,
+   "pytorch_ms": 0.5225,
+   "speedup": 1.4,
+   "forge_tflops": 184.1,
+   "pytorch_tflops": 131.5
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "2048 tokens, 1024x4096",
+   "forge_ms": 0.1377,
+   "pytorch_ms": 0.2869,
+   "speedup": 2.08,
+   "forge_tflops": 124.8,
+   "pytorch_tflops": 59.9
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "2048 tokens, 12288x4096",
+   "forge_ms": 0.9408,
+   "pytorch_ms": 1.0913,
+   "speedup": 1.16,
+   "forge_tflops": 219.1,
+   "pytorch_tflops": 188.9
+  },
+  {
+   "kernel": "fp8_linear_cutlass",
+   "shape": "2048 tokens, 4096x12288",
+   "forge_ms": 1.0841,
+   "pytorch_ms": 2.1114,
+   "speedup": 1.95,
+   "forge_tflops": 190.2,
+   "pytorch_tflops": 97.6
+  },
+  {
+   "kernel": "prefill_attention",
+   "shape": "512 new tokens after 0",
+   "forge_ms": 0.0601,
+   "pytorch_ms": 0.0763,
+   "speedup": 1.27
+  },
+  {
+   "kernel": "prefill_attention",
+   "shape": "2048 new tokens after 0",
+   "forge_ms": 0.4963,
+   "pytorch_ms": 0.4956,
+   "speedup": 1.0
+  },
+  {
+   "kernel": "prefill_attention",
+   "shape": "512 new tokens after 4096",
+   "forge_ms": 0.5677,
+   "pytorch_ms": 1.5028,
+   "speedup": 2.65
+  },
+  {
+   "kernel": "prefill_attention",
+   "shape": "2048 new tokens after 6144",
+   "forge_ms": 3.0484,
+   "pytorch_ms": 7.9845,
+   "speedup": 2.62
+  }
+ ]
+}

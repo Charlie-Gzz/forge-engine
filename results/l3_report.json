@@ -1,0 +1,184 @@
+{
+  "recorded_utc": "2026-12-10T20:55:58Z",
+  "torch": "2.14.1+cu130",
+  "thresholds": {
+    "bf16": {
+      "floor_model": "qwen3-1.7b",
+      "mean_kl_max": 0.002245264360681176,
+      "top1_disagree_pct_max": 1.3672
+    },
+    "fp8": {
+      "floor_model": "qwen3-8b-fp8",
+      "mean_kl_max": 0.02094283513724804,
+      "top1_disagree_pct_max": 4.1016
+    }
+  },
+  "runs": [
+    {
+      "model": "qwen3-0.6b",
+      "mode": "fp32",
+      "fp8_mode": null,
+      "vs_reference": {
+        "positions": 1024,
+        "top1_disagree_pct": 0.0,
+        "mean_kl": -9.18326192866914e-10,
+        "p99_kl": 1.9719591648481583e-07,
+        "max_kl": 3.649584527920524e-07
+      },
+      "batch_invariance": {
+        "positions": 1024,
+        "top1_disagree_pct": 0.0,
+        "mean_kl": -5.541607173142893e-10,
+        "p99_kl": 2.041849285205899e-07,
+        "max_kl": 3.0715094112565566e-07
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 16,
+        "first_flip_positions": []
+      },
+      "pass": true
+    },
+    {
+      "model": "qwen3-1.7b",
+      "mode": "fp32",
+      "fp8_mode": null,
+      "vs_reference": {
+        "positions": 1024,
+        "top1_disagree_pct": 0.0,
+        "mean_kl": 6.566946986197308e-10,
+        "p99_kl": 1.322759004551699e-07,
+        "max_kl": 2.5559364758009906e-07
+      },
+      "batch_invariance": {
+        "positions": 1024,
+        "top1_disagree_pct": 0.0,
+        "mean_kl": -2.0076187379203247e-09,
+        "p99_kl": 1.6279241776828712e-07,
+        "max_kl": 2.1112582260229829e-07
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 16,
+        "first_flip_positions": []
+      },
+      "pass": true
+    },
+    {
+      "model": "qwen3-0.6b",
+      "mode": "bf16",
+      "fp8_mode": null,
+      "vs_reference": {
+        "positions": 1024,
+        "top1_disagree_pct": 1.1719,
+        "mean_kl": 0.0009126475197263062,
+        "p99_kl": 0.00703370850533247,
+        "max_kl": 0.024980317801237106
+      },
+      "batch_invariance": {
+        "positions": 1024,
+        "top1_disagree_pct": 1.2695,
+        "mean_kl": 0.001105845789425075,
+        "p99_kl": 0.0078588230535388,
+        "max_kl": 0.03882444649934769
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 16,
+        "first_flip_positions": []
+      },
+      "pass": true
+    },
+    {
+      "model": "qwen3-1.7b",
+      "mode": "bf16",
+      "fp8_mode": null,
+      "vs_reference": {
+        "positions": 1024,
+        "top1_disagree_pct": 0.4883,
+        "mean_kl": 0.0009669048013165593,
+        "p99_kl": 0.009000795893371105,
+        "max_kl": 0.048223674297332764
+      },
+      "batch_invariance": {
+        "positions": 1024,
+        "top1_disagree_pct": 0.7812,
+        "mean_kl": 0.0013333199312910438,
+        "p99_kl": 0.019152944907546043,
+        "max_kl": 0.08388736844062805
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 16,
+        "first_flip_positions": []
+      },
+      "pass": true
+    },
+    {
+      "model": "qwen3-8b-fp8",
+      "mode": "fp8",
+      "fp8_mode": "scaled_mm",
+      "vs_reference": {
+        "positions": 1024,
+        "top1_disagree_pct": 2.5391,
+        "mean_kl": 0.009864503517746925,
+        "p99_kl": 0.12287202477455139,
+        "max_kl": 0.35801759362220764
+      },
+      "batch_invariance": {
+        "positions": 1024,
+        "top1_disagree_pct": 2.2461,
+        "mean_kl": 0.008117277175188065,
+        "p99_kl": 0.1343594342470169,
+        "max_kl": 0.4953298270702362
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 1,
+        "first_flip_positions": [
+          12,
+          24,
+          0,
+          43,
+          0,
+          12,
+          29,
+          49,
+          44,
+          41,
+          8,
+          20,
+          25,
+          36,
+          1
+        ]
+      },
+      "pass": true
+    },
+    {
+      "model": "qwen3-8b-fp8",
+      "mode": "fp8",
+      "fp8_mode": "reference",
+      "vs_reference": {
+        "positions": 1024,
+        "top1_disagree_pct": 2.3438,
+        "mean_kl": 0.012166362255811691,
+        "p99_kl": 0.18402786552906036,
+        "max_kl": 1.064706563949585
+      },
+      "batch_invariance": {
+        "positions": 1024,
+        "top1_disagree_pct": 1.8555,
+        "mean_kl": 0.013108478859066963,
+        "p99_kl": 0.1486734300851822,
+        "max_kl": 1.9255188703536987
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 16,
+        "first_flip_positions": []
+      },
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+# Forge dev container: CUDA 13.0 toolkit, Python 3.12, PyTorch cu130, C++ toolchain, Nsight tools.
+# Everything that compiles C++/CUDA runs here. The repo is bind-mounted at /work.
+FROM nvidia/cuda:13.0.3-devel-ubuntu24.04
+
+LABEL project=forge-engine
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    LANG=C.UTF-8 \
+    TZ=UTC \
+    # Telemetry off before any first run
+    HF_HUB_DISABLE_TELEMETRY=1 \
+    DO_NOT_TRACK=1 \
+    VLLM_NO_USAGE_STATS=1 \
+    # Caches live in the forge-cache volume, never in the repo
+    HF_HOME=/cache/hf \
+    CCACHE_DIR=/cache/ccache \
+    TORCH_EXTENSIONS_DIR=/cache/torch_extensions \
+    TRITON_CACHE_DIR=/cache/triton \
+    UV_CACHE_DIR=/cache/uv \
+    UV_LINK_MODE=copy \
+    # scikit-build-core build tree outside the (slow) Windows bind mount
+    SKBUILD_BUILD_DIR=/cache/build/skbuild \
+    FORGE_DEPS_DIR=/opt/deps \
+    VIRTUAL_ENV=/opt/venv \
+    PATH=/opt/venv/bin:/usr/local/cuda/bin:$PATH
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        python3.12 python3.12-dev python3.12-venv \
+        git curl ca-certificates \
+        cmake ninja-build build-essential ccache gdb \
+        clang-18 clang-format-18 clang-tidy-18 lld-18 libclang-rt-18-dev \
+        cuda-nsight-compute-13-0 cuda-nsight-systems-13-0 \
+    && ln -sf /usr/bin/clang-18 /usr/local/bin/clang \
+    && ln -sf /usr/bin/clang++-18 /usr/local/bin/clang++ \
+    && ln -sf /usr/bin/clang-format-18 /usr/local/bin/clang-format \
+    && ln -sf /usr/bin/clang-tidy-18 /usr/local/bin/clang-tidy \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --from=ghcr.io/astral-sh/uv:0.13.10 /uv /usr/local/bin/uv
+
+# Pinned C++ sources (tags and commits also recorded in cmake/deps.cmake). Pre-fetched so builds work offline.
+RUN mkdir -p /opt/deps && cd /opt/deps \
+    && git clone --depth 1 --branch v4.8.1 https://github.com/NVIDIA/cutlass.git cutlass \
+    && git -C cutlass rev-parse HEAD | grep -q 2c85f497547eb441f0fe80bfb0fb2e6f9add1719 \
+    && git clone --depth 1 --branch v1.18.0 https://github.com/google/googletest.git googletest \
+    && git -C googletest rev-parse HEAD | grep -q 063de7e9578f82b369302001269680b4b1553359 \
+    && git clone --depth 1 --branch v0.2.9 --recurse-submodules --shallow-submodules https://github.com/mlc-ai/xgrammar.git xgrammar \
+    && git -C xgrammar rev-parse HEAD | grep -q 8f9a1279fdbed47739bd75b4099d1d059a1ce3e0
+
+COPY docker/requirements-dev.txt /tmp/requirements-dev.txt
+RUN uv venv /opt/venv --python /usr/bin/python3.12 \
+    && uv pip install --python /opt/venv/bin/python --no-cache \
+        --index-url https://pypi.org/simple \
+        --extra-index-url https://download.pytorch.org/whl/cu130 \
+        --index-strategy unsafe-best-match \
+        -r /tmp/requirements-dev.txt
+
+# llvm-symbolizer: readable stack traces in ASan/UBSan/TSan reports. Own layer so the layers above stay cached.
+RUN apt-get update && apt-get install -y --no-install-recommends llvm-18 \
+    && ln -sf /usr/bin/llvm-symbolizer-18 /usr/local/bin/llvm-symbolizer \
+    && rm -rf /var/lib/apt/lists/*
+
+# `forge` inside the container runs the CLI from the bind-mounted repo (an installed package
+# would use its entry point). transformers must not download hub kernels (untrusted code).
+ENV USE_HUB_KERNELS=0
+RUN printf '#!/bin/sh\nexport PYTHONPATH="/work${PYTHONPATH:+:$PYTHONPATH}"\nexec python -m forge.cli "$@"\n' \
+        > /usr/local/bin/forge \
+    && chmod +x /usr/local/bin/forge
+
+WORKDIR /work

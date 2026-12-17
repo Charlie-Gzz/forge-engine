@@ -1,0 +1,42 @@
+{
+ "engine": "forge_py",
+ "suite": "m4",
+ "hours": 2.0,
+ "capacity_multiple_met": 0.1,
+ "rate_rps": 0.9611,
+ "requests_sent": 6960,
+ "limits": {
+  "p95_ttft_ratio_max": 1.25,
+  "tok_s_ratio_min": 0.9,
+  "gpu_growth_mib_max": 256,
+  "mem_growth_mib_max": 256
+ },
+ "started_utc": "2026-12-12T06:26:18Z",
+ "commit": "c03d83d",
+ "workload_sha256": "066c94cafa0efe354eed389a865e08cfae8f688acdaff535aacff4db1f914eba",
+ "status": "pass",
+ "engine_facts": {
+  "image_id": "sha256:d3409a0da66a017062bea472bb10b911743c295d8b040c68e15e18aa5439bbb9",
+  "model": "qwen3-8b-fp8",
+  "dtype": "bfloat16",
+  "fp8_weights": true,
+  "num_blocks": 1312,
+  "block_size": 16,
+  "kv_tokens": 20992,
+  "max_model_len": 8192,
+  "kv_backend": "python",
+  "scheduler_backend": "python",
+  "kernels": "reference",
+  "cuda_graphs": false,
+  "fp8_gemm": false,
+  "prefill_kernel": false,
+  "cutlass_gemm": false,
+  "vocab_size": 151936,
+  "glass_box": true,
+  "structured_output": true,
+  "speculative": false,
+  "spec_k": null,
+  "warmup_s": 14.98
+ },
+ "finished_utc": "2026-12-12T08:27:30Z"
+}

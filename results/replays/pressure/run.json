@@ -1,0 +1,35 @@
+{
+ "name": "pressure",
+ "title": "Memory pressure",
+ "blurb": "About 4,000-token prompts at 0.75 C with the KV cache cut to 10,240 tokens (640 blocks). Requests wait for memory, and running ones are paused and later recomputed when the cache runs out.",
+ "recorded_utc": "2026-12-12T03:17:00Z",
+ "engine": {
+  "num_blocks": 640,
+  "block_size": 16,
+  "kv_tokens": 10240,
+  "kv_backend": "cpp",
+  "scheduler_backend": "cpp",
+  "kernels": "cuda",
+  "cuda_graphs": true
+ },
+ "workload": "long_prompt",
+ "rate_rps": 0.633,
+ "multiple_of_c": 0.75,
+ "span_s": 20.0,
+ "batch_concurrency": 0,
+ "first_rid": 3,
+ "client_statuses": {
+  "ok": 13
+ },
+ "clock": {
+  "offset_s": 0.00032520294189453125,
+  "rtt_s": 0.0005104541778564453,
+  "rounds": 20
+ },
+ "power_source": "NVML_FI_DEV_POWER_INSTANT",
+ "calibration": {
+  "idle_w": 11.037,
+  "w_prefill": 0.02193805769673181,
+  "w_decode": 0.14052331783324928
+ }
+}

@@ -1,0 +1,701 @@
+{"t_s": 1.0, "container_mib": 974.1}
+{"t_s": 32.1, "container_mib": 984.6}
+{"t_s": 63.2, "container_mib": 984.4}
+{"t_s": 94.3, "container_mib": 986.4}
+{"t_s": 125.4, "container_mib": 988.3}
+{"t_s": 156.4, "container_mib": 990.9}
+{"t_s": 187.8, "container_mib": 992.6}
+{"t_s": 219.8, "container_mib": 995.1}
+{"t_s": 250.9, "container_mib": 997.6}
+{"t_s": 282.0, "container_mib": 999.4}
+{"t_s": 313.0, "container_mib": 1002.0}
+{"t_s": 344.1, "container_mib": 1004.0}
+{"t_s": 375.2, "container_mib": 1006.0}
+{"t_s": 406.3, "container_mib": 1007.0}
+{"t_s": 438.0, "container_mib": 1012.0}
+{"t_s": 469.1, "container_mib": 1015.0}
+{"t_s": 500.1, "container_mib": 1018.0}
+{"t_s": 531.2, "container_mib": 1019.0}
+{"t_s": 562.3, "container_mib": 1021.0}
+{"t_s": 593.4, "container_mib": 1023.0}
+{"t_s": 624.4, "container_mib": 1026.0}
+{"t_s": 655.5, "container_mib": 1028.1}
+{"t_s": 686.6, "container_mib": 1030.1}
+{"t_s": 718.2, "container_mib": 1032.2}
+{"t_s": 750.2, "container_mib": 1035.3}
+{"t_s": 781.3, "container_mib": 1038.3}
+{"t_s": 812.3, "container_mib": 1040.4}
+{"t_s": 843.4, "container_mib": 1042.4}
+{"t_s": 874.5, "container_mib": 1044.5}
+{"t_s": 905.5, "container_mib": 1046.5}
+{"t_s": 936.6, "container_mib": 1049.6}
+{"t_s": 968.3, "container_mib": 1051.6}
+{"t_s": 1000.4, "container_mib": 1054.7}
+{"t_s": 1031.4, "container_mib": 1056.8}
+{"t_s": 1062.5, "container_mib": 1060.9}
+{"t_s": 1093.6, "container_mib": 1061.9}
+{"t_s": 1124.7, "container_mib": 1063.9}
+{"t_s": 1155.7, "container_mib": 1067.0}
+{"t_s": 1186.8, "container_mib": 1069.1}
+{"t_s": 1218.5, "container_mib": 1071.1}
+{"t_s": 1250.6, "container_mib": 1073.2}
+{"t_s": 1281.6, "container_mib": 1075.2}
+{"t_s": 1312.7, "container_mib": 1077.2}
+{"t_s": 1343.7, "container_mib": 1079.3}
+{"t_s": 1374.8, "container_mib": 1081.3}
+{"t_s": 1405.9, "container_mib": 1082.4}
+{"t_s": 1437.0, "container_mib": 1085.4}
+{"t_s": 1468.7, "container_mib": 1086.5}
+{"t_s": 1499.8, "container_mib": 1094.7}
+{"t_s": 1530.9, "container_mib": 1096.7}
+{"t_s": 1561.9, "container_mib": 1098.8}
+{"t_s": 1593.0, "container_mib": 1100.8}
+{"t_s": 1624.1, "container_mib": 1102.8}
+{"t_s": 1655.2, "container_mib": 1104.9}
+{"t_s": 1686.2, "container_mib": 1108.0}
+{"t_s": 1717.3, "container_mib": 1109.0}
+{"t_s": 1748.9, "container_mib": 1108.0}
+{"t_s": 1781.0, "container_mib": 1109.0}
+{"t_s": 1812.0, "container_mib": 1109.0}
+{"t_s": 1843.1, "container_mib": 1110.0}
+{"t_s": 1874.2, "container_mib": 1109.0}
+{"t_s": 1905.3, "container_mib": 1109.0}
+{"t_s": 1936.3, "container_mib": 1109.0}
+{"t_s": 1967.4, "container_mib": 1110.0}
+{"t_s": 1999.1, "container_mib": 1110.0}
+{"t_s": 2031.1, "container_mib": 1111.0}
+{"t_s": 2062.2, "container_mib": 1111.0}
+{"t_s": 2093.2, "container_mib": 1111.0}
+{"t_s": 2124.3, "container_mib": 1111.0}
+{"t_s": 2155.4, "container_mib": 1111.0}
+{"t_s": 2186.4, "container_mib": 1111.0}
+{"t_s": 2217.5, "container_mib": 1111.0}
+{"t_s": 2249.3, "container_mib": 1111.0}
+{"t_s": 2281.3, "container_mib": 1111.0}
+{"t_s": 2312.4, "container_mib": 1112.1}
+{"t_s": 2343.4, "container_mib": 1112.1}
+{"t_s": 2374.5, "container_mib": 1112.1}
+{"t_s": 2405.6, "container_mib": 1112.1}
+{"t_s": 2436.7, "container_mib": 1112.1}
+{"t_s": 2467.8, "container_mib": 1112.1}
+{"t_s": 2499.5, "container_mib": 1112.1}
+{"t_s": 2531.5, "container_mib": 1112.1}
+{"t_s": 2562.6, "container_mib": 1112.1}
+{"t_s": 2593.7, "container_mib": 1112.1}
+{"t_s": 2624.7, "container_mib": 1113.1}
+{"t_s": 2655.8, "container_mib": 1112.1}
+{"t_s": 2686.9, "container_mib": 1112.1}
+{"t_s": 2717.9, "container_mib": 1113.1}
+{"t_s": 2749.7, "container_mib": 1112.1}
+{"t_s": 2781.7, "container_mib": 1112.1}
+{"t_s": 2812.8, "container_mib": 1112.1}
+{"t_s": 2843.9, "container_mib": 1113.1}
+{"t_s": 2874.9, "container_mib": 1113.1}
+{"t_s": 2906.0, "container_mib": 1114.1}
+{"t_s": 2937.1, "container_mib": 1113.1}
+{"t_s": 2968.2, "container_mib": 1114.1}
+{"t_s": 2999.9, "container_mib": 1113.1}
+{"t_s": 3031.9, "container_mib": 1114.1}
+{"t_s": 3062.9, "container_mib": 1114.1}
+{"t_s": 3094.0, "container_mib": 1113.1}
+{"t_s": 3125.1, "container_mib": 1114.1}
+{"t_s": 3156.2, "container_mib": 1113.1}
+{"t_s": 3187.2, "container_mib": 1113.1}
+{"t_s": 3218.3, "container_mib": 1114.1}
+{"t_s": 3250.0, "container_mib": 1113.1}
+{"t_s": 3282.1, "container_mib": 1114.1}
+{"t_s": 3313.1, "container_mib": 1113.1}
+{"t_s": 3344.2, "container_mib": 1114.1}
+{"t_s": 3375.3, "container_mib": 1118.2}
+{"t_s": 3406.4, "container_mib": 1118.2}
+{"t_s": 3437.4, "container_mib": 1118.2}
+{"t_s": 3468.5, "container_mib": 1118.2}
+{"t_s": 3500.2, "container_mib": 1119.2}
+{"t_s": 3531.3, "container_mib": 1118.2}
+{"t_s": 3562.4, "container_mib": 1118.2}
+{"t_s": 3593.4, "container_mib": 1118.2}
+{"t_s": 3624.5, "container_mib": 1119.2}
+{"t_s": 3655.6, "container_mib": 1118.2}
+{"t_s": 3686.6, "container_mib": 1118.2}
+{"t_s": 3717.7, "container_mib": 1118.2}
+{"t_s": 3748.8, "container_mib": 1118.2}
+{"t_s": 3780.5, "container_mib": 1119.2}
+{"t_s": 3812.5, "container_mib": 1118.2}
+{"t_s": 3843.6, "container_mib": 1118.2}
+{"t_s": 3874.6, "container_mib": 1118.2}
+{"t_s": 3905.7, "container_mib": 1118.2}
+{"t_s": 3936.8, "container_mib": 1118.2}
+{"t_s": 3967.8, "container_mib": 1118.2}
+{"t_s": 3998.9, "container_mib": 1118.2}
+{"t_s": 4030.7, "container_mib": 1118.2}
+{"t_s": 4062.7, "container_mib": 1118.2}
+{"t_s": 4093.8, "container_mib": 1118.2}
+{"t_s": 4124.8, "container_mib": 1118.2}
+{"t_s": 4155.9, "container_mib": 1119.2}
+{"t_s": 4187.0, "container_mib": 1118.2}
+{"t_s": 4218.0, "container_mib": 1118.2}
+{"t_s": 4249.1, "container_mib": 1119.2}
+{"t_s": 4280.9, "container_mib": 1118.2}
+{"t_s": 4312.9, "container_mib": 1119.2}
+{"t_s": 4344.0, "container_mib": 1119.2}
+{"t_s": 4375.1, "container_mib": 1118.2}
+{"t_s": 4406.1, "container_mib": 1118.2}
+{"t_s": 4437.2, "container_mib": 1118.2}
+{"t_s": 4468.3, "container_mib": 1119.2}
+{"t_s": 4499.4, "container_mib": 1118.2}
+{"t_s": 4531.1, "container_mib": 1118.2}
+{"t_s": 4563.1, "container_mib": 1118.2}
+{"t_s": 4594.2, "container_mib": 1118.2}
+{"t_s": 4625.3, "container_mib": 1119.2}
+{"t_s": 4656.4, "container_mib": 1119.2}
+{"t_s": 4687.4, "container_mib": 1118.2}
+{"t_s": 4718.5, "container_mib": 1118.2}
+{"t_s": 4749.6, "container_mib": 1118.2}
+{"t_s": 4781.3, "container_mib": 1118.2}
+{"t_s": 4813.3, "container_mib": 1119.2}
+{"t_s": 4844.4, "container_mib": 1118.2}
+{"t_s": 4875.5, "container_mib": 1118.2}
+{"t_s": 4906.5, "container_mib": 1118.2}
+{"t_s": 4937.6, "container_mib": 1119.2}
+{"t_s": 4968.7, "container_mib": 1119.2}
+{"t_s": 4999.8, "container_mib": 1119.2}
+{"t_s": 5031.5, "container_mib": 1119.2}
+{"t_s": 5063.5, "container_mib": 1118.2}
+{"t_s": 5094.6, "container_mib": 1119.2}
+{"t_s": 5125.6, "container_mib": 1119.2}
+{"t_s": 5156.7, "container_mib": 1118.2}
+{"t_s": 5187.8, "container_mib": 1119.2}
+{"t_s": 5218.8, "container_mib": 1123.3}
+{"t_s": 5249.9, "container_mib": 1123.3}
+{"t_s": 5281.7, "container_mib": 1123.3}
+{"t_s": 5313.7, "container_mib": 1124.4}
+{"t_s": 5344.8, "container_mib": 1123.3}
+{"t_s": 5375.8, "container_mib": 1123.3}
+{"t_s": 5406.9, "container_mib": 1124.4}
+{"t_s": 5438.0, "container_mib": 1124.4}
+{"t_s": 5469.0, "container_mib": 1123.3}
+{"t_s": 5500.1, "container_mib": 1124.4}
+{"t_s": 5531.9, "container_mib": 1123.3}
+{"t_s": 5563.9, "container_mib": 1123.3}
+{"t_s": 5594.9, "container_mib": 1124.4}
+{"t_s": 5626.0, "container_mib": 1123.3}
+{"t_s": 5657.1, "container_mib": 1124.4}
+{"t_s": 5688.1, "container_mib": 1123.3}
+{"t_s": 5719.2, "container_mib": 1124.4}
+{"t_s": 5750.3, "container_mib": 1123.3}
+{"t_s": 5782.0, "container_mib": 1124.4}
+{"t_s": 5814.0, "container_mib": 1124.4}
+{"t_s": 5845.1, "container_mib": 1124.4}
+{"t_s": 5876.1, "container_mib": 1124.4}
+{"t_s": 5907.2, "container_mib": 1124.4}
+{"t_s": 5938.3, "container_mib": 1124.4}
+{"t_s": 5969.4, "container_mib": 1124.4}
+{"t_s": 6000.4, "container_mib": 1124.4}
+{"t_s": 6032.2, "container_mib": 1124.4}
+{"t_s": 6064.2, "container_mib": 1124.4}
+{"t_s": 6095.3, "container_mib": 1124.4}
+{"t_s": 6126.4, "container_mib": 1124.4}
+{"t_s": 6157.4, "container_mib": 1124.4}
+{"t_s": 6188.5, "container_mib": 1124.4}
+{"t_s": 6219.6, "container_mib": 1124.4}
+{"t_s": 6250.6, "container_mib": 1123.3}
+{"t_s": 6282.4, "container_mib": 1123.3}
+{"t_s": 6314.4, "container_mib": 1124.4}
+{"t_s": 6345.5, "container_mib": 1124.4}
+{"t_s": 6376.6, "container_mib": 1124.4}
+{"t_s": 6407.6, "container_mib": 1123.3}
+{"t_s": 6438.7, "container_mib": 1123.3}
+{"t_s": 6469.8, "container_mib": 1124.4}
+{"t_s": 6500.8, "container_mib": 1124.4}
+{"t_s": 6532.6, "container_mib": 1123.3}
+{"t_s": 6564.6, "container_mib": 1124.4}
+{"t_s": 6595.7, "container_mib": 1124.4}
+{"t_s": 6626.7, "container_mib": 1124.4}
+{"t_s": 6657.8, "container_mib": 1123.3}
+{"t_s": 6688.9, "container_mib": 1124.4}
+{"t_s": 6719.9, "container_mib": 1124.4}
+{"t_s": 6751.0, "container_mib": 1124.4}
+{"t_s": 6782.8, "container_mib": 1123.3}
+{"t_s": 6814.8, "container_mib": 1124.4}
+{"t_s": 6845.9, "container_mib": 1124.4}
+{"t_s": 6877.0, "container_mib": 1124.4}
+{"t_s": 6908.0, "container_mib": 1124.4}
+{"t_s": 6939.1, "container_mib": 1124.4}
+{"t_s": 6970.2, "container_mib": 1124.4}
+{"t_s": 7001.2, "container_mib": 1123.3}
+{"t_s": 7033.0, "container_mib": 1124.4}
+{"t_s": 7064.0, "container_mib": 1124.4}
+{"t_s": 7095.1, "container_mib": 1124.4}
+{"t_s": 7126.2, "container_mib": 1123.3}
+{"t_s": 7157.2, "container_mib": 1124.4}
+{"t_s": 7188.3, "container_mib": 1123.3}
+{"t_s": 0.1, "gpu_mib": 13943}
+{"t_s": 30.4, "gpu_mib": 14011}
+{"t_s": 60.7, "gpu_mib": 14011}
+{"t_s": 90.9, "gpu_mib": 14011}
+{"t_s": 121.2, "gpu_mib": 14011}
+{"t_s": 151.5, "gpu_mib": 14039}
+{"t_s": 181.8, "gpu_mib": 14071}
+{"t_s": 212.0, "gpu_mib": 14071}
+{"t_s": 242.3, "gpu_mib": 14071}
+{"t_s": 272.6, "gpu_mib": 14071}
+{"t_s": 302.9, "gpu_mib": 14071}
+{"t_s": 333.2, "gpu_mib": 14071}
+{"t_s": 363.5, "gpu_mib": 14071}
+{"t_s": 393.7, "gpu_mib": 14071}
+{"t_s": 423.9, "gpu_mib": 14271}
+{"t_s": 454.2, "gpu_mib": 14271}
+{"t_s": 484.5, "gpu_mib": 14271}
+{"t_s": 514.8, "gpu_mib": 14271}
+{"t_s": 545.0, "gpu_mib": 14271}
+{"t_s": 575.3, "gpu_mib": 14271}
+{"t_s": 605.6, "gpu_mib": 14271}
+{"t_s": 635.8, "gpu_mib": 14271}
+{"t_s": 666.1, "gpu_mib": 14271}
+{"t_s": 696.4, "gpu_mib": 14299}
+{"t_s": 726.7, "gpu_mib": 14299}
+{"t_s": 756.9, "gpu_mib": 14299}
+{"t_s": 787.2, "gpu_mib": 14299}
+{"t_s": 817.5, "gpu_mib": 14482}
+{"t_s": 847.8, "gpu_mib": 14482}
+{"t_s": 878.1, "gpu_mib": 14482}
+{"t_s": 908.3, "gpu_mib": 14482}
+{"t_s": 938.6, "gpu_mib": 14482}
+{"t_s": 968.9, "gpu_mib": 14490}
+{"t_s": 999.1, "gpu_mib": 14490}
+{"t_s": 1029.4, "gpu_mib": 14490}
+{"t_s": 1059.7, "gpu_mib": 14490}
+{"t_s": 1090.0, "gpu_mib": 14490}
+{"t_s": 1120.3, "gpu_mib": 14490}
+{"t_s": 1150.5, "gpu_mib": 14490}
+{"t_s": 1180.8, "gpu_mib": 14490}
+{"t_s": 1211.1, "gpu_mib": 14490}
+{"t_s": 1241.3, "gpu_mib": 14490}
+{"t_s": 1271.6, "gpu_mib": 14490}
+{"t_s": 1301.9, "gpu_mib": 14490}
+{"t_s": 1332.2, "gpu_mib": 14490}
+{"t_s": 1362.4, "gpu_mib": 14490}
+{"t_s": 1392.7, "gpu_mib": 14490}
+{"t_s": 1423.0, "gpu_mib": 14490}
+{"t_s": 1453.3, "gpu_mib": 14490}
+{"t_s": 1483.6, "gpu_mib": 14490}
+{"t_s": 1513.8, "gpu_mib": 14490}
+{"t_s": 1544.2, "gpu_mib": 14490}
+{"t_s": 1574.4, "gpu_mib": 14604}
+{"t_s": 1604.7, "gpu_mib": 14604}
+{"t_s": 1635.0, "gpu_mib": 14604}
+{"t_s": 1665.3, "gpu_mib": 14604}
+{"t_s": 1695.5, "gpu_mib": 14604}
+{"t_s": 1725.8, "gpu_mib": 14604}
+{"t_s": 1756.1, "gpu_mib": 14604}
+{"t_s": 1786.3, "gpu_mib": 14604}
+{"t_s": 1816.6, "gpu_mib": 14604}
+{"t_s": 1846.9, "gpu_mib": 14604}
+{"t_s": 1877.1, "gpu_mib": 14604}
+{"t_s": 1907.4, "gpu_mib": 14604}
+{"t_s": 1937.7, "gpu_mib": 14604}
+{"t_s": 1968.0, "gpu_mib": 14604}
+{"t_s": 1998.3, "gpu_mib": 14604}
+{"t_s": 2028.6, "gpu_mib": 14604}
+{"t_s": 2058.9, "gpu_mib": 14604}
+{"t_s": 2089.1, "gpu_mib": 14604}
+{"t_s": 2119.4, "gpu_mib": 14604}
+{"t_s": 2149.6, "gpu_mib": 14604}
+{"t_s": 2179.9, "gpu_mib": 14604}
+{"t_s": 2210.2, "gpu_mib": 14604}
+{"t_s": 2240.4, "gpu_mib": 14604}
+{"t_s": 2270.7, "gpu_mib": 14604}
+{"t_s": 2301.0, "gpu_mib": 14604}
+{"t_s": 2331.2, "gpu_mib": 14604}
+{"t_s": 2361.5, "gpu_mib": 14604}
+{"t_s": 2391.8, "gpu_mib": 14604}
+{"t_s": 2422.1, "gpu_mib": 14604}
+{"t_s": 2452.4, "gpu_mib": 14604}
+{"t_s": 2482.7, "gpu_mib": 14604}
+{"t_s": 2512.9, "gpu_mib": 14604}
+{"t_s": 2543.2, "gpu_mib": 14604}
+{"t_s": 2573.5, "gpu_mib": 14604}
+{"t_s": 2603.8, "gpu_mib": 14604}
+{"t_s": 2634.0, "gpu_mib": 14604}
+{"t_s": 2664.3, "gpu_mib": 14604}
+{"t_s": 2694.6, "gpu_mib": 14604}
+{"t_s": 2724.9, "gpu_mib": 14604}
+{"t_s": 2755.2, "gpu_mib": 14604}
+{"t_s": 2785.5, "gpu_mib": 14604}
+{"t_s": 2815.8, "gpu_mib": 14604}
+{"t_s": 2846.0, "gpu_mib": 14604}
+{"t_s": 2876.3, "gpu_mib": 14604}
+{"t_s": 2906.5, "gpu_mib": 14604}
+{"t_s": 2936.8, "gpu_mib": 14604}
+{"t_s": 2967.1, "gpu_mib": 14604}
+{"t_s": 2997.4, "gpu_mib": 14604}
+{"t_s": 3027.7, "gpu_mib": 14604}
+{"t_s": 3058.0, "gpu_mib": 14604}
+{"t_s": 3088.2, "gpu_mib": 14604}
+{"t_s": 3118.5, "gpu_mib": 14604}
+{"t_s": 3148.8, "gpu_mib": 14604}
+{"t_s": 3179.1, "gpu_mib": 14604}
+{"t_s": 3209.4, "gpu_mib": 14604}
+{"t_s": 3239.6, "gpu_mib": 14604}
+{"t_s": 3269.9, "gpu_mib": 14604}
+{"t_s": 3300.2, "gpu_mib": 14604}
+{"t_s": 3330.5, "gpu_mib": 14604}
+{"t_s": 3360.8, "gpu_mib": 14604}
+{"t_s": 3391.1, "gpu_mib": 14604}
+{"t_s": 3421.3, "gpu_mib": 14604}
+{"t_s": 3451.6, "gpu_mib": 14604}
+{"t_s": 3481.9, "gpu_mib": 14604}
+{"t_s": 3512.2, "gpu_mib": 14604}
+{"t_s": 3542.5, "gpu_mib": 14604}
+{"t_s": 3572.8, "gpu_mib": 14604}
+{"t_s": 3603.0, "gpu_mib": 14604}
+{"t_s": 3633.3, "gpu_mib": 14604}
+{"t_s": 3663.6, "gpu_mib": 14604}
+{"t_s": 3693.9, "gpu_mib": 14604}
+{"t_s": 3724.1, "gpu_mib": 14604}
+{"t_s": 3754.4, "gpu_mib": 14604}
+{"t_s": 3784.7, "gpu_mib": 14604}
+{"t_s": 3815.0, "gpu_mib": 14604}
+{"t_s": 3845.3, "gpu_mib": 14604}
+{"t_s": 3875.5, "gpu_mib": 14604}
+{"t_s": 3905.8, "gpu_mib": 14604}
+{"t_s": 3936.1, "gpu_mib": 14604}
+{"t_s": 3966.4, "gpu_mib": 14604}
+{"t_s": 3996.7, "gpu_mib": 14604}
+{"t_s": 4027.0, "gpu_mib": 14604}
+{"t_s": 4057.3, "gpu_mib": 14604}
+{"t_s": 4087.6, "gpu_mib": 14604}
+{"t_s": 4117.9, "gpu_mib": 14604}
+{"t_s": 4148.2, "gpu_mib": 14604}
+{"t_s": 4178.4, "gpu_mib": 14604}
+{"t_s": 4208.7, "gpu_mib": 14604}
+{"t_s": 4239.0, "gpu_mib": 14604}
+{"t_s": 4269.2, "gpu_mib": 14604}
+{"t_s": 4299.5, "gpu_mib": 14604}
+{"t_s": 4329.8, "gpu_mib": 14604}
+{"t_s": 4360.1, "gpu_mib": 14604}
+{"t_s": 4390.4, "gpu_mib": 14604}
+{"t_s": 4420.7, "gpu_mib": 14598}
+{"t_s": 4450.9, "gpu_mib": 14598}
+{"t_s": 4481.2, "gpu_mib": 14598}
+{"t_s": 4511.5, "gpu_mib": 14598}
+{"t_s": 4541.7, "gpu_mib": 14598}
+{"t_s": 4572.1, "gpu_mib": 14598}
+{"t_s": 4602.3, "gpu_mib": 14598}
+{"t_s": 4632.6, "gpu_mib": 14598}
+{"t_s": 4662.9, "gpu_mib": 14598}
+{"t_s": 4693.2, "gpu_mib": 14598}
+{"t_s": 4723.4, "gpu_mib": 14598}
+{"t_s": 4753.7, "gpu_mib": 14598}
+{"t_s": 4784.0, "gpu_mib": 14598}
+{"t_s": 4814.3, "gpu_mib": 14598}
+{"t_s": 4844.5, "gpu_mib": 14598}
+{"t_s": 4874.8, "gpu_mib": 14598}
+{"t_s": 4905.1, "gpu_mib": 14598}
+{"t_s": 4935.4, "gpu_mib": 14598}
+{"t_s": 4965.7, "gpu_mib": 14598}
+{"t_s": 4996.0, "gpu_mib": 14598}
+{"t_s": 5026.3, "gpu_mib": 14598}
+{"t_s": 5056.5, "gpu_mib": 14598}
+{"t_s": 5086.7, "gpu_mib": 14598}
+{"t_s": 5117.0, "gpu_mib": 14598}
+{"t_s": 5147.3, "gpu_mib": 14598}
+{"t_s": 5177.6, "gpu_mib": 14598}
+{"t_s": 5207.9, "gpu_mib": 14598}
+{"t_s": 5238.2, "gpu_mib": 14598}
+{"t_s": 5268.5, "gpu_mib": 14598}
+{"t_s": 5298.7, "gpu_mib": 14598}
+{"t_s": 5329.0, "gpu_mib": 14598}
+{"t_s": 5359.3, "gpu_mib": 14598}
+{"t_s": 5389.6, "gpu_mib": 14598}
+{"t_s": 5419.8, "gpu_mib": 14598}
+{"t_s": 5450.1, "gpu_mib": 14598}
+{"t_s": 5480.4, "gpu_mib": 14598}
+{"t_s": 5510.7, "gpu_mib": 14598}
+{"t_s": 5541.0, "gpu_mib": 14598}
+{"t_s": 5571.3, "gpu_mib": 14598}
+{"t_s": 5601.5, "gpu_mib": 14598}
+{"t_s": 5631.8, "gpu_mib": 14598}
+{"t_s": 5662.2, "gpu_mib": 14598}
+{"t_s": 5692.4, "gpu_mib": 14598}
+{"t_s": 5722.7, "gpu_mib": 14598}
+{"t_s": 5753.0, "gpu_mib": 14598}
+{"t_s": 5783.3, "gpu_mib": 14598}
+{"t_s": 5813.6, "gpu_mib": 14598}
+{"t_s": 5843.8, "gpu_mib": 14598}
+{"t_s": 5874.1, "gpu_mib": 14598}
+{"t_s": 5904.4, "gpu_mib": 14598}
+{"t_s": 5934.7, "gpu_mib": 14598}
+{"t_s": 5964.9, "gpu_mib": 14598}
+{"t_s": 5995.2, "gpu_mib": 14598}
+{"t_s": 6025.5, "gpu_mib": 14598}
+{"t_s": 6055.7, "gpu_mib": 14598}
+{"t_s": 6086.0, "gpu_mib": 14598}
+{"t_s": 6116.3, "gpu_mib": 14598}
+{"t_s": 6146.6, "gpu_mib": 14598}
+{"t_s": 6176.9, "gpu_mib": 14598}
+{"t_s": 6207.2, "gpu_mib": 14598}
+{"t_s": 6237.5, "gpu_mib": 14598}
+{"t_s": 6267.8, "gpu_mib": 14598}
+{"t_s": 6298.1, "gpu_mib": 14598}
+{"t_s": 6328.3, "gpu_mib": 14598}
+{"t_s": 6358.6, "gpu_mib": 14598}
+{"t_s": 6388.9, "gpu_mib": 14598}
+{"t_s": 6419.2, "gpu_mib": 14598}
+{"t_s": 6449.5, "gpu_mib": 14598}
+{"t_s": 6479.7, "gpu_mib": 14598}
+{"t_s": 6510.0, "gpu_mib": 14598}
+{"t_s": 6540.2, "gpu_mib": 14598}
+{"t_s": 6570.5, "gpu_mib": 14598}
+{"t_s": 6600.8, "gpu_mib": 14598}
+{"t_s": 6631.1, "gpu_mib": 14598}
+{"t_s": 6661.3, "gpu_mib": 14598}
+{"t_s": 6691.6, "gpu_mib": 14598}
+{"t_s": 6721.9, "gpu_mib": 14598}
+{"t_s": 6752.2, "gpu_mib": 14598}
+{"t_s": 6782.5, "gpu_mib": 14598}
+{"t_s": 6812.8, "gpu_mib": 14598}
+{"t_s": 6843.1, "gpu_mib": 14598}
+{"t_s": 6873.3, "gpu_mib": 14598}
+{"t_s": 6903.6, "gpu_mib": 14598}
+{"t_s": 6933.9, "gpu_mib": 14598}
+{"t_s": 6964.2, "gpu_mib": 14598}
+{"t_s": 6994.4, "gpu_mib": 14598}
+{"t_s": 7024.7, "gpu_mib": 14598}
+{"t_s": 7055.0, "gpu_mib": 14598}
+{"t_s": 7085.3, "gpu_mib": 14598}
+{"t_s": 7115.5, "gpu_mib": 14598}
+{"t_s": 7145.8, "gpu_mib": 14598}
+{"t_s": 7176.1, "gpu_mib": 14598}
+{"t_s": 7206.4, "gpu_mib": 14598}
+{"t_s": 1.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12810.0}
+{"t_s": 32.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12856.0}
+{"t_s": 63.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12856.0}
+{"t_s": 94.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12856.0}
+{"t_s": 125.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12856.0}
+{"t_s": 156.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12884.0}
+{"t_s": 187.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 219.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 250.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 282.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 313.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 344.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 375.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 406.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 12916.0}
+{"t_s": 438.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 469.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 500.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 531.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 562.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 593.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 624.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 655.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 686.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13116.0}
+{"t_s": 718.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 750.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 781.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 812.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 843.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 874.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 905.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 936.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 968.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1000.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1031.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1062.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1093.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1124.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1155.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1186.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1218.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1250.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1281.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1312.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1343.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1374.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1405.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1437.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1468.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1499.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1530.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13144.0}
+{"t_s": 1561.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1593.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1624.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1655.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1686.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1717.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1749.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1781.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1812.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1843.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1874.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1905.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1936.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1967.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 1999.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2031.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2062.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2093.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2124.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2155.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2186.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2217.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2249.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2281.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2312.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2343.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2374.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2405.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2436.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2467.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2499.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2531.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2562.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2593.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2624.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2655.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2686.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2717.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2749.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2781.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2812.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2843.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2875.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2906.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2937.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2968.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 2999.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3031.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3063.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3094.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3125.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3156.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3187.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3218.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3250.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3282.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3313.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3344.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3375.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3406.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3437.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3468.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3500.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3531.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3562.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3593.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3624.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3655.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3686.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3717.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3748.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3780.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3812.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3843.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3874.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3905.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3936.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3967.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 3998.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4030.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4062.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4093.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4124.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4155.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4187.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4218.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4249.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4280.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4312.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4344.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4375.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4406.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4437.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4468.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4499.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4531.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4563.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4594.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4625.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4656.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4687.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4718.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4749.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4781.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4813.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4844.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4875.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4906.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4937.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4968.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 4999.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5031.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5063.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5094.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5125.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5156.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5187.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5218.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5249.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5281.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5313.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5344.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5375.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5406.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5438.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5469.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5500.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5531.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5563.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5594.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5626.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5657.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5688.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5719.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5750.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5782.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5814.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5845.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5876.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5907.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5938.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 5969.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6000.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6032.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6064.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6095.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6126.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6157.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6188.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6219.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6250.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6282.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6314.4, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6345.5, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6376.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6407.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6438.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6469.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6500.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6532.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6564.6, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6595.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6626.7, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6657.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6688.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6720.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6751.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6782.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6814.8, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6845.9, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6877.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6908.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6939.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 6970.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7001.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7033.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7064.0, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7095.1, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7126.2, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7157.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}
+{"t_s": 7188.3, "torch_allocated_mib": 12619.0, "torch_reserved_mib": 13258.0}

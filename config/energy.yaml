@@ -1,0 +1,36 @@
+# Electricity price and energy accounting (frozen with the benchmark method).
+price:
+  usd_per_kwh: 0.1817
+  what: US average residential retail price, September 2026
+  source: EIA Electricity Monthly Update, https://www.eia.gov/electricity/monthly/update/print-version.php
+  checked: 2026-12-10
+  note: EIA's STEO (December 2026) forecasts about 18 cents/kWh for the 2026 average.
+
+# What the meter measures: GPU board power from NVML (sampled every 0.25 s on the Windows host). It does
+# not include the CPU, RAM, fans or the power supply loss; the reported numbers say "GPU board energy".
+measurement:
+  source: NVML nvmlDeviceGetPowerUsage (board power, mW), host side
+  interval_s: 0.25
+
+# Energy split rule (how a window's energy is attributed to requests; forge/obs/energy.py implements it).
+# 1. Idle power P_idle comes from a calibration run with the engine loaded and no requests.
+# 2. For each engine step, step energy = integral of measured power over the step's time span.
+# 3. Idle share (P_idle * duration) is reported separately as "idle", never charged to requests.
+# 4. The rest (dynamic energy) is split across the requests in the step in proportion to the tokens
+#    each one processed in that step (prefill tokens and decode tokens counted alike, weights from the
+#    calibration: prefill token weight w_p and decode token weight w_d, fitted once and frozen).
+# 5. Conservation check: sum of per-request energy + idle = measured total, error reported.
+# Benchmark points report J per output token = window GPU energy / output tokens (all in).
+split:
+  idle_from: calibration run, no requests, engine loaded
+  weights_from: calibration run, frozen before any energy result is reported
+
+# Calibration, frozen 2026-12-12 02:54 UTC from results/energy_calibration.json (medians of 3 repeats,
+# method in docs/METHOD.md, section 9). Copied by hand from that file's "median"; never tuned after results.
+calibration:
+  idle_w: 11.037
+  w_prefill: 0.02193805769673181
+  w_decode: 0.14052331783324928
+# Not used by the split: J per decode token with 8 in flight (same calibration), to report sensitivity.
+calibration_sensitivity:
+  decode_batch8_j: 0.36365610039417706

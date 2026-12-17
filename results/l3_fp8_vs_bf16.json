@@ -1,0 +1,65 @@
+{
+  "recorded_utc": "2026-12-10T20:43:09Z",
+  "reference": "transformers Qwen/Qwen3-8B BF16 (CPU offload), greedy continuations, teacher forcing",
+  "candidate": "Forge Qwen3-8B-FP8-dynamic",
+  "runs": {
+    "scaled_mm": {
+      "vs_bf16": {
+        "positions": 1024,
+        "top1_disagree_pct": 2.9297,
+        "mean_kl": 0.011879297904670238,
+        "p99_kl": 0.19465523958206177,
+        "max_kl": 0.4812798798084259
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 3,
+        "first_flip_positions": [
+          12,
+          24,
+          11,
+          43,
+          34,
+          12,
+          32,
+          39,
+          23,
+          51,
+          32,
+          5,
+          1
+        ]
+      }
+    },
+    "reference": {
+      "vs_bf16": {
+        "positions": 1024,
+        "top1_disagree_pct": 2.4414,
+        "mean_kl": 0.012033969163894653,
+        "p99_kl": 0.2115611433982849,
+        "max_kl": 0.32985901832580566
+      },
+      "greedy": {
+        "prompts": 16,
+        "identical": 1,
+        "first_flip_positions": [
+          23,
+          25,
+          0,
+          46,
+          0,
+          27,
+          29,
+          39,
+          23,
+          41,
+          8,
+          20,
+          5,
+          36,
+          47
+        ]
+      }
+    }
+  }
+}

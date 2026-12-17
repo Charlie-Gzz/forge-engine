@@ -1,0 +1,21 @@
+{
+ "recorded_utc": "2026-12-12T18:26:33Z",
+ "commit": "d6b3092",
+ "where": "Modal RTX-PRO-6000 (sm_120 build of the same kernels), CUDA 13.0 toolkit",
+ "suite": [
+  "tests/kernels/test_l2_bitmask.py",
+  "tests/kernels/test_l2_speculative.py"
+ ],
+ "tools": {
+  "racecheck": {
+   "exit_code": null,
+   "timed_out": true,
+   "seconds": 1500.7,
+   "error_summary_lines": [],
+   "racecheck_summary_lines": [],
+   "printed_error_kernels": {},
+   "forge_kernels_with_errors": [],
+   "pytest": null
+  }
+ }
+}

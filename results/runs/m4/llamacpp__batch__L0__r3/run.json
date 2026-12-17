@@ -1,0 +1,38 @@
+{
+ "level": 0,
+ "multiple_of_c": 0.0,
+ "rate_rps": 0.0,
+ "run": "r3",
+ "engine_facts": {
+  "image_id": "sha256:a244c8039485013a25560c6d66805920538dd127586ad1d373653ac7f4266505",
+  "n_slots": "64",
+  "n_ctx_slot": "20992",
+  "kv_unified": "true",
+  "build": "b13151-f7c9e791e",
+  "n_ctx": 20992,
+  "total_slots": 64,
+  "model_ftype": "Q8_0"
+ },
+ "startup_s": 2.5,
+ "gpu_used_mib_before_engine": 1798,
+ "natural_stop": false,
+ "prompts_reused_after_restart": false,
+ "engine": "llamacpp",
+ "workload": "batch",
+ "workload_sha256": "8b2a3cedd034662a74b5f399ec5079e0e1f43252dde77f090c6889295695b7b0",
+ "mode": "closed",
+ "window": {
+  "warmup_s": 20,
+  "measure_s": 60,
+  "drain_s": 120
+ },
+ "slo": {
+  "ttft_s": 2.0,
+  "tpot_s": 0.1
+ },
+ "requests_sent": 400,
+ "started_utc": "2026-12-11T17:21:48Z",
+ "commit": "652830f+dirty",
+ "status": "ok",
+ "finished_utc": "2026-12-11T17:23:11Z"
+}

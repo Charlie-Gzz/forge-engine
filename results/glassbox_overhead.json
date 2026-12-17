@@ -1,0 +1,63 @@
+{
+  "model": "qwen3-8b-fp8",
+  "requests": 64,
+  "prompt_len": 512,
+  "out_len": 256,
+  "repeats": 3,
+  "median_output_tok_s_on": 996.1,
+  "median_output_tok_s_off": 998.1,
+  "overhead_pct": 0.2,
+  "median_glass_box_us_per_step": 65.6,
+  "target_pct": 2.0,
+  "runs": [
+    {
+      "glass_box": true,
+      "wall_s": 16.4127,
+      "output_tok_s": 998.3,
+      "steps": 505,
+      "glass_box_us_per_step": 44.5
+    },
+    {
+      "glass_box": false,
+      "wall_s": 16.4157,
+      "output_tok_s": 998.1,
+      "steps": 503,
+      "glass_box_us_per_step": null
+    },
+    {
+      "glass_box": true,
+      "wall_s": 16.4474,
+      "output_tok_s": 996.1,
+      "steps": 503,
+      "glass_box_us_per_step": 65.6
+    },
+    {
+      "glass_box": false,
+      "wall_s": 16.4012,
+      "output_tok_s": 999.0,
+      "steps": 503,
+      "glass_box_us_per_step": null
+    },
+    {
+      "glass_box": true,
+      "wall_s": 16.457,
+      "output_tok_s": 995.6,
+      "steps": 503,
+      "glass_box_us_per_step": 67.4
+    },
+    {
+      "glass_box": false,
+      "wall_s": 16.4216,
+      "output_tok_s": 997.7,
+      "steps": 503,
+      "glass_box_us_per_step": null
+    }
+  ],
+  "engine": {
+    "kv_backend": "cpp",
+    "scheduler_backend": "cpp",
+    "kernels": "cuda",
+    "cuda_graphs": true,
+    "num_blocks": 2157
+  }
+}

@@ -1,0 +1,9 @@
+# Service-level objective for an interactive chat request (frozen with the benchmark method).
+# A request meets the SLO if both hold; goodput counts such requests per second.
+request:
+  ttft_s: 2.0    # time to first token
+  tpot_s: 0.100  # mean time per output token after the first (10 tok/s, faster than reading speed)
+# A load level is "within SLO" for the fleet if both p95 values hold (used by the capacity probe).
+fleet:
+  p95_ttft_s: 2.0
+  p95_itl_s: 0.100

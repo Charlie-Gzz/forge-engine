@@ -1,0 +1,33 @@
+# CPU-only test dependencies for CI. Same versions as docker/requirements-dev.txt; torch from the CPU index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+numpy==2.5.5
+safetensors==0.8.0
+tokenizers==0.23.3
+transformers==5.27.0
+huggingface-hub==2.7.0
+jinja2==3.1.6
+pyyaml==6.0.4
+pytest==9.2.0
+pytest-timeout==2.4.0
+hypothesis==6.170.40
+ruff==0.17.7
+# Server: same pins as the dev container.
+fastapi==0.167.0
+starlette==1.10.0
+uvicorn==0.56.0
+pydantic==2.14.4
+pydantic-core==2.50.5
+anyio==4.16.0
+httpx==0.29.0
+httpcore==1.0.9
+h11==0.16.0
+openai==3.66.0
+prometheus-client==0.26.0
+# C++ core build: same pins as the dev container.
+scikit-build-core==1.1.2
+nanobind==3.1.0
+pathspec==1.1.1
+packaging==26.4
+# xgrammar's CMake looks up the tvm_ffi Python package at configure time; same pin as the dev container.
+apache-tvm-ffi==0.1.16

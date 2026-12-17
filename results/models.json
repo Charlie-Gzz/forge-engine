@@ -1,0 +1,50 @@
+{
+  "qwen3-0.6b": {
+    "id": "Qwen/Qwen3-0.6B",
+    "license": "apache-2.0",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "role": "speculative decoding draft, fp32 golden tests",
+    "size_bytes": 1519182365,
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B"
+  },
+  "qwen3-1.7b": {
+    "id": "Qwen/Qwen3-1.7B",
+    "license": "apache-2.0",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "role": "fast development",
+    "size_bytes": 4079423234,
+    "url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+  },
+  "qwen3-14b-fp8": {
+    "id": "RedHatAI/Qwen3-14B-FP8-dynamic",
+    "license": "apache-2.0",
+    "revision": "7bd515207da87f8cd7708fa8dfa6c741e2cb2f07",
+    "role": "bigger-model run on one Modal RTX PRO 6000 (same FP8 per-channel layout as the 8B)",
+    "size_bytes": 16344761948,
+    "url": "https://huggingface.co/RedHatAI/Qwen3-14B-FP8-dynamic"
+  },
+  "qwen3-8b": {
+    "id": "Qwen/Qwen3-8B",
+    "license": "apache-2.0",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "role": "unquantized correctness reference (BF16)",
+    "size_bytes": 16397431693,
+    "url": "https://huggingface.co/Qwen/Qwen3-8B"
+  },
+  "qwen3-8b-fp8": {
+    "id": "RedHatAI/Qwen3-8B-FP8-dynamic",
+    "license": "apache-2.0",
+    "revision": "890802947aff79ff55e36f966e60a332a61e52cb",
+    "role": "headline results (FP8 per-channel weights, per-token dynamic activations)",
+    "size_bytes": 9454519871,
+    "url": "https://huggingface.co/RedHatAI/Qwen3-8B-FP8-dynamic"
+  },
+  "qwen3-8b-gguf": {
+    "id": "Qwen/Qwen3-8B-GGUF",
+    "license": "apache-2.0",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "role": "llama.cpp baseline (Q8_0, a different format, labeled)",
+    "size_bytes": 8709525689,
+    "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+  }
+}

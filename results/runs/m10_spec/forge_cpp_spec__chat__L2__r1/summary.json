@@ -1,0 +1,53 @@
+{
+ "interactive": {
+  "requests": 577,
+  "finished": 577,
+  "errors": 0,
+  "incomplete": 0,
+  "length_mismatch": 0,
+  "offered_rps": 9.617,
+  "ttft_ms": {
+   "p50": 26143.57,
+   "p95": 46007.26,
+   "p99": 50063.58
+  },
+  "itl_ms": {
+   "p50": 35.3,
+   "p95": 39.13,
+   "p99": 652.53
+  },
+  "tpot_ms_mean": 45.99,
+  "output_tok_s": 923.0,
+  "request_rps": 4.176,
+  "goodput_rps": 0.0,
+  "slo_met_frac": 0.0,
+  "span_s": 138.17,
+  "output_tokens": 127534
+ },
+ "window": {
+  "seconds": 60.0,
+  "tokens_streamed": {
+   "interactive": 80304
+  },
+  "tokens_per_s": {
+   "interactive": 1338.4
+  },
+  "gpu_peak_mib": 16251,
+  "gpu_mean_power_w": 143.0,
+  "gpu_energy_j": 8556.8,
+  "j_per_token": 0.1066
+ },
+ "gpu_peak_mib_run": 16251,
+ "prompt_tokens_sum": 30260,
+ "status": "ok",
+ "errors_sample": [],
+ "engine_counters": {
+  "steps": 2832,
+  "preemptions": 0,
+  "spec_steps": 93,
+  "proposed": 1151,
+  "accepted": 463,
+  "grammar_rejects": 0,
+  "acceptance_rate": 0.4023
+ }
+}

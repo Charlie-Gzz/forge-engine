@@ -1,0 +1,54 @@
+{
+ "qwen3-1.7b/fp32/max_batch=64": {
+  "target": "qwen3-1.7b",
+  "mode": "fp32",
+  "draft": "qwen3-0.6b bf16",
+  "spec_max_batch": 64,
+  "prompts": 16,
+  "identical": 16,
+  "first_flip_positions": [],
+  "spec_steps": 26,
+  "proposed": 1001,
+  "accepted": 494,
+  "acceptance_rate": 0.4935,
+  "tokens_per_spec_step": 29.154
+ },
+ "qwen3-1.7b/fp32/max_batch=4": {
+  "target": "qwen3-1.7b",
+  "mode": "fp32",
+  "draft": "qwen3-0.6b bf16",
+  "spec_max_batch": 4,
+  "prompts": 16,
+  "identical": 16,
+  "first_flip_positions": [],
+  "spec_steps": 4,
+  "proposed": 23,
+  "accepted": 12,
+  "acceptance_rate": 0.5217,
+  "tokens_per_spec_step": 5.0
+ },
+ "qwen3-8b-fp8/fp8/max_batch=64": {
+  "target": "qwen3-8b-fp8",
+  "mode": "fp8",
+  "draft": "qwen3-0.6b bf16",
+  "spec_max_batch": 64,
+  "prompts": 16,
+  "identical": 7,
+  "first_flip_positions": [
+   12,
+   11,
+   11,
+   19,
+   43,
+   29,
+   39,
+   6,
+   8
+  ],
+  "spec_steps": 29,
+  "proposed": 1150,
+  "accepted": 457,
+  "acceptance_rate": 0.3974,
+  "tokens_per_spec_step": 26.138
+ }
+}

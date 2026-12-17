@@ -1,0 +1,33 @@
+{
+ "recorded_utc": "2026-12-11T14:08:45Z",
+ "commit": "3dfb4ff",
+ "where": "Modal L4 (sm_89 build of the same kernels), CUDA 13.0 toolkit",
+ "suite": "tests/kernels/test_l2_kernels.py",
+ "tools": {
+  "memcheck": {
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 24.5,
+   "error_summary_lines": [
+    0
+   ],
+   "pytest": null
+  },
+  "racecheck": {
+   "exit_code": null,
+   "timed_out": true,
+   "seconds": 601.0,
+   "error_summary_lines": [],
+   "pytest": null
+  },
+  "initcheck": {
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 34.4,
+   "error_summary_lines": [
+    0
+   ],
+   "pytest": null
+  }
+ }
+}

@@ -1,0 +1,29 @@
+# Python packages inside the dev container. Compiled to requirements-dev.txt with exact pins:
+#   uv pip compile docker/requirements-dev.in -o docker/requirements-dev.txt \
+#     --python-version 3.12 --python-platform x86_64-manylinux_2_28 \
+#     --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cu130 \
+#     --index-strategy unsafe-best-match
+torch==2.14.1+cu130
+numpy
+safetensors
+tokenizers
+transformers
+accelerate
+huggingface_hub
+fastapi
+uvicorn
+httpx
+openai
+nvidia-ml-py
+prometheus-client
+pyyaml
+pytest
+pytest-timeout
+hypothesis
+matplotlib
+plotly
+xgrammar==0.2.9
+nanobind==3.1.0
+scikit-build-core
+ruff
+datasets

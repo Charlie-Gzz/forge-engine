@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Forge">
+  <!-- A spark made of small blocks (KV blocks): a plus of squares with two corner sparks. -->
+  <rect x="13" y="2" width="6" height="6" rx="1.2" fill="#818CF8"/>
+  <rect x="13" y="24" width="6" height="6" rx="1.2" fill="#818CF8"/>
+  <rect x="2" y="13" width="6" height="6" rx="1.2" fill="#818CF8"/>
+  <rect x="24" y="13" width="6" height="6" rx="1.2" fill="#818CF8"/>
+  <rect x="12" y="12" width="8" height="8" rx="1.6" fill="#E5E7EB"/>
+  <rect x="6" y="6" width="4" height="4" rx="1" fill="#818CF8" opacity="0.55"/>
+  <rect x="22" y="22" width="4" height="4" rx="1" fill="#818CF8" opacity="0.55"/>
+</svg>

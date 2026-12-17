@@ -1,0 +1,263 @@
+{
+ "chat": {
+  "capacity_rps": 16.819,
+  "first_over_rps": 17.62,
+  "steps": [
+   {
+    "rate": 0.5,
+    "ok": true,
+    "ttft_p95_ms": 54.34,
+    "itl_p95_ms": 11.28
+   },
+   {
+    "rate": 0.75,
+    "ok": true,
+    "ttft_p95_ms": 34.89,
+    "itl_p95_ms": 11.34
+   },
+   {
+    "rate": 1.125,
+    "ok": true,
+    "ttft_p95_ms": 36.68,
+    "itl_p95_ms": 11.45
+   },
+   {
+    "rate": 1.6875,
+    "ok": true,
+    "ttft_p95_ms": 35.94,
+    "itl_p95_ms": 11.62
+   },
+   {
+    "rate": 2.53125,
+    "ok": true,
+    "ttft_p95_ms": 38.26,
+    "itl_p95_ms": 12.14
+   },
+   {
+    "rate": 3.796875,
+    "ok": true,
+    "ttft_p95_ms": 37.97,
+    "itl_p95_ms": 12.56
+   },
+   {
+    "rate": 5.6953125,
+    "ok": true,
+    "ttft_p95_ms": 42.37,
+    "itl_p95_ms": 13.39
+   },
+   {
+    "rate": 8.54296875,
+    "ok": true,
+    "ttft_p95_ms": 38.95,
+    "itl_p95_ms": 12.2
+   },
+   {
+    "rate": 12.814453125,
+    "ok": true,
+    "ttft_p95_ms": 61.76,
+    "itl_p95_ms": 20.19
+   },
+   {
+    "rate": 19.2216796875,
+    "ok": false,
+    "ttft_p95_ms": 3525.68,
+    "itl_p95_ms": 47.4
+   },
+   {
+    "rate": 16.01806640625,
+    "ok": true,
+    "ttft_p95_ms": 83.82,
+    "itl_p95_ms": 27.67
+   },
+   {
+    "rate": 17.619873046875,
+    "ok": false,
+    "ttft_p95_ms": 3521.33,
+    "itl_p95_ms": 53.78
+   },
+   {
+    "rate": 16.8189697265625,
+    "ok": true,
+    "ttft_p95_ms": 75.75,
+    "itl_p95_ms": 24.23
+   }
+  ],
+  "engine": "vllm_default",
+  "engine_facts": {
+   "image_id": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+   "version": "0.34.0",
+   "kv_cache_blocks": "400",
+   "kv_cache_tokens": "25,600",
+   "max_concurrency_at_max_len": "3.12",
+   "weights_gib": "8.8",
+   "linear_kernel": "CutlassFP8ScaledMMLinearKernel / CompressedTensorsW8A8Fp8",
+   "attention_backend": "FLASH_ATTN",
+   "prefix_caching": "True",
+   "chunked_prefill": "True",
+   "cuda_graph_mode": "FULL_AND_PIECEWISE",
+   "kv_cache_dtype": "auto",
+   "non_default_args": "{'model_tag': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'host': '0.0.0.0', 'model': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'revision': '890802947aff79ff55e36f966e60a332a61e52cb', 'max_model_len': 8192, 'gpu_memory_utilization': 0.85}"
+  },
+  "startup_s": 111.9,
+  "window": {
+   "warmup_s": 15,
+   "measure_s": 45,
+   "drain_s": 60
+  },
+  "probed_utc": "2026-12-11T02:05:52Z"
+ },
+ "no_sharing": {
+  "capacity_rps": 4.746,
+  "first_over_rps": 4.983,
+  "steps": [
+   {
+    "rate": 0.5,
+    "ok": true,
+    "ttft_p95_ms": 242.56,
+    "itl_p95_ms": 14.38
+   },
+   {
+    "rate": 0.75,
+    "ok": true,
+    "ttft_p95_ms": 250.44,
+    "itl_p95_ms": 14.1
+   },
+   {
+    "rate": 1.125,
+    "ok": true,
+    "ttft_p95_ms": 529.17,
+    "itl_p95_ms": 15.57
+   },
+   {
+    "rate": 1.6875,
+    "ok": true,
+    "ttft_p95_ms": 623.83,
+    "itl_p95_ms": 14.63
+   },
+   {
+    "rate": 2.53125,
+    "ok": true,
+    "ttft_p95_ms": 805.35,
+    "itl_p95_ms": 18.19
+   },
+   {
+    "rate": 3.796875,
+    "ok": true,
+    "ttft_p95_ms": 1319.81,
+    "itl_p95_ms": 96.61
+   },
+   {
+    "rate": 5.6953125,
+    "ok": false,
+    "ttft_p95_ms": 2043.3,
+    "itl_p95_ms": 97.6
+   },
+   {
+    "rate": 4.74609375,
+    "ok": true,
+    "ttft_p95_ms": 1389.43,
+    "itl_p95_ms": 90.51
+   },
+   {
+    "rate": 5.220703125,
+    "ok": false,
+    "ttft_p95_ms": 20393.09,
+    "itl_p95_ms": 159.65
+   },
+   {
+    "rate": 4.9833984375,
+    "ok": false,
+    "ttft_p95_ms": 6601.77,
+    "itl_p95_ms": 160.43
+   }
+  ],
+  "engine": "vllm_default",
+  "engine_facts": {
+   "image_id": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+   "version": "0.34.0",
+   "kv_cache_blocks": "400",
+   "kv_cache_tokens": "25,600",
+   "max_concurrency_at_max_len": "3.12",
+   "weights_gib": "8.8",
+   "linear_kernel": "CutlassFP8ScaledMMLinearKernel / CompressedTensorsW8A8Fp8",
+   "attention_backend": "FLASH_ATTN",
+   "prefix_caching": "True",
+   "chunked_prefill": "True",
+   "cuda_graph_mode": "FULL_AND_PIECEWISE",
+   "kv_cache_dtype": "auto",
+   "non_default_args": "{'model_tag': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'host': '0.0.0.0', 'model': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'revision': '890802947aff79ff55e36f966e60a332a61e52cb', 'max_model_len': 8192, 'gpu_memory_utilization': 0.85}"
+  },
+  "startup_s": 113.7,
+  "window": {
+   "warmup_s": 15,
+   "measure_s": 45,
+   "drain_s": 60
+  },
+  "probed_utc": "2026-12-11T02:20:42Z"
+ },
+ "long_prompt": {
+  "capacity_rps": 0.844,
+  "first_over_rps": 0.891,
+  "steps": [
+   {
+    "rate": 0.5,
+    "ok": true,
+    "ttft_p95_ms": 825.36,
+    "itl_p95_ms": 14.15
+   },
+   {
+    "rate": 0.75,
+    "ok": true,
+    "ttft_p95_ms": 965.59,
+    "itl_p95_ms": 15.7
+   },
+   {
+    "rate": 1.125,
+    "ok": false,
+    "ttft_p95_ms": 2191.9,
+    "itl_p95_ms": 168.05
+   },
+   {
+    "rate": 0.9375,
+    "ok": false,
+    "ttft_p95_ms": 4605.8,
+    "itl_p95_ms": 15.8
+   },
+   {
+    "rate": 0.84375,
+    "ok": true,
+    "ttft_p95_ms": 1491.35,
+    "itl_p95_ms": 30.23
+   },
+   {
+    "rate": 0.890625,
+    "ok": false,
+    "ttft_p95_ms": 3137.9,
+    "itl_p95_ms": 111.06
+   }
+  ],
+  "engine": "vllm_default",
+  "engine_facts": {
+   "image_id": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+   "version": "0.34.0",
+   "kv_cache_blocks": "400",
+   "kv_cache_tokens": "25,600",
+   "max_concurrency_at_max_len": "3.12",
+   "weights_gib": "8.8",
+   "linear_kernel": "CutlassFP8ScaledMMLinearKernel / CompressedTensorsW8A8Fp8",
+   "attention_backend": "FLASH_ATTN",
+   "prefix_caching": "True",
+   "chunked_prefill": "True",
+   "cuda_graph_mode": "FULL_AND_PIECEWISE",
+   "kv_cache_dtype": "auto",
+   "non_default_args": "{'model_tag': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'host': '0.0.0.0', 'model': 'RedHatAI/Qwen3-8B-FP8-dynamic', 'revision': '890802947aff79ff55e36f966e60a332a61e52cb', 'max_model_len': 8192, 'gpu_memory_utilization': 0.85}"
+  },
+  "startup_s": 113.6,
+  "window": {
+   "warmup_s": 15,
+   "measure_s": 45,
+   "drain_s": 60
+  },
+  "probed_utc": "2026-12-11T02:29:03Z"
+ }
+}

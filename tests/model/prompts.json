@@ -1,0 +1,21 @@
+{
+  "note": "Frozen L3 prompt set (DECISIONS.md, 2026-12-10). Hand-written for Forge. Do not edit; add a new file instead.",
+  "prompts": [
+    "Explain what a hash table is in two sentences.",
+    "Write a haiku about a lighthouse in winter.",
+    "What is 37 multiplied by 43? Show your steps.",
+    "Translate to French: The train leaves at seven in the morning.",
+    "List five vegetables that grow well in cold climates.",
+    "Write a Python function that reverses a linked list.",
+    "Why is the sky blue? Answer for a ten-year-old.",
+    "Summarize the plot of a heist movie you invent, in three sentences.",
+    "What are the main differences between TCP and UDP?",
+    "Give me a short packing list for a weekend camping trip.",
+    "Write the opening line of a mystery novel set on a space station.",
+    "Convert 72 degrees Fahrenheit to Celsius and explain the formula.",
+    "What does the word 'ephemeral' mean? Use it in a sentence.",
+    "Suggest three names for a bakery that only sells bread.",
+    "Describe how a bicycle gear system works.",
+    "Write a SQL query that counts orders per customer, highest first."
+  ]
+}

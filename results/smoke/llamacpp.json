@@ -1,0 +1,232 @@
+{
+ "engine": "llamacpp",
+ "startup_s": 2.6,
+ "facts": {
+  "image_id": "sha256:a244c8039485013a25560c6d66805920538dd127586ad1d373653ac7f4266505",
+  "n_slots": "64",
+  "n_ctx_slot": "20992",
+  "kv_unified": "true",
+  "build": "b13151-f7c9e791e",
+  "n_ctx": 20992,
+  "total_slots": 64,
+  "model_ftype": "Q8_0"
+ },
+ "workloads": {
+  "chat": [
+   {
+    "id": 0,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 21,
+    "expected_prompt": 21,
+    "output_tokens": 87,
+    "expected_output": 87,
+    "chunks": 87,
+    "ttft_ms": 87.9
+   },
+   {
+    "id": 1,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 20,
+    "expected_prompt": 20,
+    "output_tokens": 33,
+    "expected_output": 33,
+    "chunks": 33,
+    "ttft_ms": 34.5
+   },
+   {
+    "id": 2,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 21,
+    "expected_prompt": 21,
+    "output_tokens": 139,
+    "expected_output": 139,
+    "chunks": 137,
+    "ttft_ms": 64.2
+   }
+  ],
+  "shared_prefix": [
+   {
+    "id": 0,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 1039,
+    "expected_prompt": 1039,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 128,
+    "ttft_ms": 280.9
+   },
+   {
+    "id": 1,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 1076,
+    "expected_prompt": 1076,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 128,
+    "ttft_ms": 420.0
+   },
+   {
+    "id": 2,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 1036,
+    "expected_prompt": 1036,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 128,
+    "ttft_ms": 418.0
+   }
+  ],
+  "no_sharing": [
+   {
+    "id": 0,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 1039,
+    "expected_prompt": 1039,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 128,
+    "ttft_ms": 621.7
+   },
+   {
+    "id": 1,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 1076,
+    "expected_prompt": 1076,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 128,
+    "ttft_ms": 760.4
+   },
+   {
+    "id": 2,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 1036,
+    "expected_prompt": 1036,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 128,
+    "ttft_ms": 758.5
+   }
+  ],
+  "long_prompt": [
+   {
+    "id": 0,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 4023,
+    "expected_prompt": 4023,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 126,
+    "ttft_ms": 1391.2
+   },
+   {
+    "id": 1,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 4023,
+    "expected_prompt": 4023,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 126,
+    "ttft_ms": 891.4
+   },
+   {
+    "id": 2,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 6023,
+    "expected_prompt": 6023,
+    "output_tokens": 128,
+    "expected_output": 128,
+    "chunks": 126,
+    "ttft_ms": 2164.7
+   }
+  ],
+  "batch": [
+   {
+    "id": 0,
+    "lane": "batch",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 48,
+    "expected_prompt": 48,
+    "output_tokens": 304,
+    "expected_output": 304,
+    "chunks": 302,
+    "ttft_ms": 1549.8
+   }
+  ],
+  "mixed_lanes": [
+   {
+    "id": 0,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 41,
+    "expected_prompt": 41,
+    "output_tokens": 269,
+    "expected_output": 269,
+    "chunks": 265,
+    "ttft_ms": 77.6
+   },
+   {
+    "id": 1,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 46,
+    "expected_prompt": 46,
+    "output_tokens": 431,
+    "expected_output": 431,
+    "chunks": 412,
+    "ttft_ms": 75.4
+   },
+   {
+    "id": 2,
+    "lane": "interactive",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 47,
+    "expected_prompt": 47,
+    "output_tokens": 322,
+    "expected_output": 322,
+    "chunks": 318,
+    "ttft_ms": 73.3
+   },
+   {
+    "id": 1500,
+    "lane": "batch",
+    "status": "ok",
+    "error": null,
+    "prompt_tokens": 13,
+    "expected_prompt": 13,
+    "output_tokens": 512,
+    "expected_output": 512,
+    "chunks": 462,
+    "ttft_ms": 71.4
+   }
+  ]
+ }
+}

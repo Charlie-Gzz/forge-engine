@@ -1,0 +1,35 @@
+{
+ "name": "quiet",
+ "title": "Quiet",
+ "blurb": "Chat traffic at 0.1 C (about 2 requests per second). Several requests run at once, but none waits in the queue.",
+ "recorded_utc": "2026-12-12T03:15:37Z",
+ "engine": {
+  "num_blocks": 1312,
+  "block_size": 16,
+  "kv_tokens": 20992,
+  "kv_backend": "cpp",
+  "scheduler_backend": "cpp",
+  "kernels": "cuda",
+  "cuda_graphs": true
+ },
+ "workload": "chat",
+ "rate_rps": 1.9222,
+ "multiple_of_c": 0.1,
+ "span_s": 15.0,
+ "batch_concurrency": 0,
+ "first_rid": 3,
+ "client_statuses": {
+  "ok": 29
+ },
+ "clock": {
+  "offset_s": 0.0005128383636474609,
+  "rtt_s": 0.0,
+  "rounds": 20
+ },
+ "power_source": "NVML_FI_DEV_POWER_INSTANT",
+ "calibration": {
+  "idle_w": 11.037,
+  "w_prefill": 0.02193805769673181,
+  "w_decode": 0.14052331783324928
+ }
+}

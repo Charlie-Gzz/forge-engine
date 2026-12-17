@@ -1,0 +1,40 @@
+# Frozen benchmark method (docs/METHOD.md, section 3). Changes after the freeze are listed there with the reason and
+# the date.
+runs_per_point: 3
+port: 8000
+
+# Open-loop windows (seconds of schedule time). Requests arriving in the warm-up window are sent but
+# not measured; the run then waits up to drain_s after the measured window for in-flight requests.
+window:
+  warmup_s: 20
+  measure_s: 60
+  drain_s: 120
+
+# Load levels are multiples of a capacity C measured once on vLLM (defaults) with the capacity probe:
+# the highest request rate where vLLM still meets the fleet SLO (p95 TTFT and p95 ITL). The probe
+# results and the resulting rates are written to results/capacity.json and copied into docs/METHOD.md.
+capacity_probe:
+  engine: vllm_default
+  start_rps: 0.5
+  factor: 1.5      # geometric ramp until the fleet SLO breaks, then bisect 3 times
+  bisect_steps: 3
+  warmup_s: 15
+  measure_s: 45
+  drain_s: 60
+
+# Extension rule (written before any run): if vLLM (defaults) still meets the fleet SLO at the top
+# level of a workload in run 1, add levels at +0.25 C (at most 2), for every engine.
+extension: {step: 0.25, max_extra: 2}
+
+workloads:
+  chat:          {mode: open, levels: [0.1, 0.25, 0.5, 0.75, 1.0, 1.25], capacity: chat}
+  shared_prefix: {mode: open, levels: [0.25, 0.75], capacity: no_sharing}
+  no_sharing:    {mode: open, levels: [0.25, 0.75], capacity: no_sharing}
+  long_prompt:   {mode: open, levels: [0.25, 0.75], capacity: long_prompt}
+  batch:         {mode: closed, concurrency: 64, timeout_s: 1800}
+  mixed_lanes:   {mode: mixed, levels: [0.25, 0.5], capacity: chat, batch_concurrency: 16}
+
+# One extra run per engine with natural stopping (ignore_eos off), reported separately.
+natural_stop: {workload: chat, level: 0.5}
+
+engines: [forge_py, vllm_default, vllm_matched, llamacpp]

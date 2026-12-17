@@ -1,0 +1,313 @@
+accelerate==1.16.0
+    # via -r docker/requirements-dev.in
+annotated-doc==0.0.7
+    # via
+    #   fastapi
+    #   typer
+annotated-types==0.8.0
+    # via pydantic
+anyio==4.16.0
+    # via
+    #   fastapi
+    #   httpx
+    #   httpx2
+    #   openai
+    #   starlette
+apache-tvm-ffi==0.1.16
+    # via xgrammar
+certifi==2026.11.20
+    # via
+    #   httpcore
+    #   httpx
+click==8.5.1
+    # via
+    #   huggingface-hub
+    #   uvicorn
+contourpy==1.4.0
+    # via matplotlib
+cuda-bindings==13.5.1
+    # via torch
+cuda-pathfinder==1.9.1
+    # via cuda-bindings
+cuda-toolkit==13.0.3.0
+    # via torch
+cycler==0.12.1
+    # via matplotlib
+datasets==5.2.0
+    # via -r docker/requirements-dev.in
+dill==0.4.1
+    # via
+    #   datasets
+    #   multiprocess
+fastapi==0.167.0
+    # via -r docker/requirements-dev.in
+filelock==4.4.2
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   torch
+fonttools==4.69.1
+    # via matplotlib
+fsspec==2026.9.0
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   torch
+h11==0.16.0
+    # via
+    #   httpcore
+    #   httpcore2
+    #   uvicorn
+hf-xet==1.8.2
+    # via huggingface-hub
+httpcore==1.0.9
+    # via httpx
+httpcore2==2.18.1
+    # via httpx2
+httpx==0.29.0
+    # via -r docker/requirements-dev.in
+httpx2==2.18.1
+    # via
+    #   huggingface-hub
+    #   openai
+huggingface-hub==2.7.0
+    # via
+    #   -r docker/requirements-dev.in
+    #   accelerate
+    #   datasets
+    #   kernels
+    #   tokenizers
+    #   transformers
+hypothesis==6.170.40
+    # via -r docker/requirements-dev.in
+idna==3.21
+    # via
+    #   anyio
+    #   httpx
+    #   httpx2
+iniconfig==2.3.1
+    # via pytest
+jinja2==3.1.6
+    # via torch
+jiter==0.19.0
+    # via openai
+kernels==0.19.1
+    # via transformers
+kiwisolver==1.5.1
+    # via matplotlib
+markdown-it-py==4.3.0
+    # via rich
+markupsafe==3.0.4
+    # via jinja2
+matplotlib==3.11.2
+    # via -r docker/requirements-dev.in
+mdurl==0.1.2
+    # via markdown-it-py
+mpmath==1.3.0
+    # via sympy
+multiprocess==0.70.19
+    # via datasets
+nanobind==3.1.0
+    # via -r docker/requirements-dev.in
+narwhals==2.31.0
+    # via plotly
+networkx==3.7
+    # via torch
+numpy==2.5.5
+    # via
+    #   -r docker/requirements-dev.in
+    #   accelerate
+    #   contourpy
+    #   datasets
+    #   matplotlib
+    #   pandas
+    #   transformers
+    #   xgrammar
+nvidia-cublas==13.1.1.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cudnn-cu13
+    #   nvidia-cusolver
+nvidia-cuda-cupti==13.0.85
+    # via cuda-toolkit
+nvidia-cuda-nvrtc==13.0.88
+    # via
+    #   cuda-toolkit
+    #   nvidia-cublas
+nvidia-cuda-runtime==13.0.96
+    # via cuda-toolkit
+nvidia-cudnn-cu13==9.24.0.43
+    # via torch
+nvidia-cufft==12.0.0.61
+    # via cuda-toolkit
+nvidia-cufile==1.15.1.6
+    # via cuda-toolkit
+nvidia-curand==10.4.0.35
+    # via cuda-toolkit
+nvidia-cusolver==12.0.4.66
+    # via cuda-toolkit
+nvidia-cusparse==12.6.3.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cusolver
+nvidia-cusparselt-cu13==0.8.1
+    # via torch
+nvidia-ml-py==13.620.70
+    # via -r docker/requirements-dev.in
+nvidia-nccl-cu13==2.30.7
+    # via torch
+nvidia-nvjitlink==13.5.79
+    # via
+    #   cuda-toolkit
+    #   nvidia-cufft
+    #   nvidia-cusolver
+    #   nvidia-cusparse
+nvidia-nvshmem-cu13==3.4.5
+    # via torch
+nvidia-nvtx==13.0.85
+    # via cuda-toolkit
+openai==3.66.0
+    # via -r docker/requirements-dev.in
+opentelemetry-api==1.46.1
+    # via fastapi
+packaging==26.4
+    # via
+    #   accelerate
+    #   datasets
+    #   huggingface-hub
+    #   kernels
+    #   matplotlib
+    #   plotly
+    #   pytest
+    #   scikit-build-core
+    #   transformers
+pandas==3.1.2
+    # via datasets
+pathspec==1.1.1
+    # via scikit-build-core
+pillow==13.0.0
+    # via matplotlib
+plotly==7.2.0
+    # via -r docker/requirements-dev.in
+pluggy==1.7.0
+    # via pytest
+prometheus-client==0.26.0
+    # via -r docker/requirements-dev.in
+psutil==7.2.2
+    # via accelerate
+pyarrow==26.0.1
+    # via datasets
+pydantic==2.14.4
+    # via
+    #   fastapi
+    #   openai
+    #   typer
+    #   xgrammar
+pydantic-core==2.50.5
+    # via pydantic
+pygments==2.21.0
+    # via
+    #   pytest
+    #   rich
+pyparsing==3.3.3
+    # via matplotlib
+pytest==9.2.0
+    # via
+    #   -r docker/requirements-dev.in
+    #   pytest-timeout
+pytest-timeout==2.4.0
+    # via -r docker/requirements-dev.in
+python-dateutil==4.0.0
+    # via
+    #   matplotlib
+    #   pandas
+pyyaml==6.0.4
+    # via
+    #   -r docker/requirements-dev.in
+    #   accelerate
+    #   datasets
+    #   huggingface-hub
+    #   kernels
+    #   transformers
+regex==2026.12.8
+    # via transformers
+rich==15.0.0
+    # via typer
+ruff==0.17.7
+    # via -r docker/requirements-dev.in
+safetensors==0.8.0
+    # via
+    #   -r docker/requirements-dev.in
+    #   accelerate
+    #   transformers
+scikit-build-core==1.1.2
+    # via -r docker/requirements-dev.in
+setuptools==84.2.1
+    # via torch
+shellingham==1.5.4
+    # via typer
+sniffio==1.3.1
+    # via openai
+sortedcontainers==2.4.0
+    # via hypothesis
+starlette==1.10.0
+    # via fastapi
+sympy==1.14.0
+    # via torch
+tokenizers==0.23.3
+    # via
+    #   -r docker/requirements-dev.in
+    #   transformers
+tomlkit==0.15.3
+    # via kernels
+torch==2.14.1+cu130
+    # via
+    #   -r docker/requirements-dev.in
+    #   accelerate
+    #   xgrammar
+tqdm==4.70.1
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   transformers
+transformers==5.27.0
+    # via
+    #   -r docker/requirements-dev.in
+    #   xgrammar
+triton==3.8.0
+    # via
+    #   torch
+    #   xgrammar
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
+typer==0.29.3
+    # via transformers
+typing-extensions==4.16.0
+    # via
+    #   anyio
+    #   apache-tvm-ffi
+    #   fastapi
+    #   httpx2
+    #   huggingface-hub
+    #   openai
+    #   opentelemetry-api
+    #   pydantic
+    #   pydantic-core
+    #   starlette
+    #   torch
+    #   typing-inspection
+    #   xgrammar
+typing-inspection==0.4.5
+    # via
+    #   fastapi
+    #   pydantic
+tzdata==2026.6
+    # via python-dateutil
+uvicorn==0.56.0
+    # via -r docker/requirements-dev.in
+xgrammar==0.2.9
+    # via -r docker/requirements-dev.in
+xxhash==4.1.0
+    # via datasets
